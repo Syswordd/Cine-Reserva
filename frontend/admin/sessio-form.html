@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nova sessió | CineReserva</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&amp;family=Merriweather:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pagines/admin.css">
+</head>
+<body>
+  <header class="capcalera">
+    <a class="salta" href="#contingut">Salta al contingut</a>
+    <a class="logo" href="index.html"><img src="../img/icon-clapperboard.svg" width="24" height="24" alt=""> CineReserva</a>
+    <span class="etiqueta-admin">Admin</span>
+    <div class="capcalera__accions">
+      <span class="usuari"><img src="../img/icon-user.svg" width="20" height="20" alt=""> Administrador</span>
+      <a class="tanca-sessio" href="../index.html"><img src="../img/icon-log-out.svg" width="16" height="16" alt=""> Tanca sessió</a>
+    </div>
+    <details class="menu-mobil">
+      <summary>Menú</summary>
+      <ul>
+        <li><a href="index.html">Tauler</a></li>
+        <li><a href="pelicules.html">Pel·lícules</a></li>
+        <li><a href="sessions.html" aria-current="page">Sessions</a></li>
+        <li><a href="sales.html">Sales</a></li>
+        <li><a href="usuaris.html">Usuaris</a></li>
+        <li><a href="reserves.html">Reserves</a></li>
+        <li><a href="../index.html">Tanca sessió</a></li>
+      </ul>
+    </details>
+  </header>
+  <main id="contingut" class="amb-menu admin">
+    <nav class="menu-lateral" aria-label="Menú d'administració">
+      <p>Administració</p>
+      <ul>
+        <li><a href="index.html">Tauler</a></li>
+        <li><a href="pelicules.html">Pel·lícules</a></li>
+        <li><a href="sessions.html" aria-current="page">Sessions</a></li>
+        <li><a href="sales.html">Sales</a></li>
+        <li><a href="usuaris.html">Usuaris</a></li>
+        <li><a href="reserves.html">Reserves</a></li>
+      </ul>
+    </nav>
+    <div class="contingut">
+      <h1>Nova sessió</h1>
+      <form class="formulari formulari-admin panell" action="sessions.html" method="post">
+        <h2>Dades de la sessió</h2>
+        <div class="camp">
+          <label for="pelicula">Pel·lícula</label>
+          <select id="pelicula" name="pelicula" required>
+            <option value="">Tria una pel·lícula</option>
+            <option>El darrer projeccionista</option>
+            <option>Ombres de Montjuïc</option>
+            <option>La gran fuga del gat</option>
+            <option>Llum de tardor</option>
+            <option>Operació Tibidabo</option>
+          </select>
+        </div>
+        <div class="camp">
+          <label for="sala">Sala</label>
+          <select id="sala" name="sala" required>
+            <option value="">Tria una sala</option>
+            <option>Sala 1</option>
+            <option>Sala 2</option>
+            <option>Sala 3</option>
+          </select>
+        </div>
+        <div class="camps">
+          <div class="camp">
+            <label for="data">Data</label>
+            <input type="date" id="data" name="data" min="2026-12-17" required>
+          </div>
+          <div class="camp">
+            <label for="hora">Hora</label>
+            <input type="time" id="hora" name="hora" required>
+          </div>
+        </div>
+        <div class="camp">
+          <label for="preu">Preu (€)</label>
+          <input type="number" id="preu" name="preu" min="0" step="0.01" placeholder="8,50" required>
+        </div>
+        <div class="grup-botons">
+          <button class="boto boto--primari" type="submit">Desa</button>
+          <a class="boto boto--secundari" href="sessions.html">Cancel·la</a>
+        </div>
+      </form>
+    </div>
+  </main>
+  <footer class="peu">
+    <p>© 2026 CineReserva</p>
+    <ul>
+      <li><a href="#">Avís legal</a></li>
+      <li><a href="#">Privacitat</a></li>
+      <li><a href="#">Contacte</a></li>
+    </ul>
+  </footer>
+</body>
+</html>

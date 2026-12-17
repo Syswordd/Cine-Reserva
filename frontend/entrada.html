@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entrada CF-7H2K | CineReserva</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&amp;family=Merriweather:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pagines/entrada.css">
+</head>
+<body>
+  <header class="capcalera">
+    <a class="salta" href="#contingut">Salta al contingut</a>
+    <a class="logo" href="index.html"><img src="img/icon-clapperboard.svg" width="24" height="24" alt=""> CineReserva</a>
+    <nav class="capcalera__nav" aria-label="Menú principal">
+      <ul>
+        <li><a href="index.html">Inici</a></li>
+        <li><a href="index.html#cartellera">Cartellera</a></li>
+        <li><a href="reserves.html" aria-current="page">Les meves reserves</a></li>
+      </ul>
+    </nav>
+    <div class="capcalera__accions">
+      <a class="usuari" href="perfil.html"><img src="img/icon-user.svg" width="20" height="20" alt=""> Ian Membrive</a>
+      <a class="tanca-sessio" href="index.html"><img src="img/icon-log-out.svg" width="16" height="16" alt=""> Tanca sessió</a>
+    </div>
+    <details class="menu-mobil">
+      <summary>Menú</summary>
+      <ul>
+        <li><a href="index.html">Inici</a></li>
+        <li><a href="index.html#cartellera">Cartellera</a></li>
+        <li><a href="reserves.html" aria-current="page">Les meves reserves</a></li>
+        <li><a href="perfil.html">El meu perfil</a></li>
+        <li><a href="index.html">Tanca sessió</a></li>
+      </ul>
+    </details>
+  </header>
+  <main id="contingut">
+    <nav class="ruta" aria-label="Ruta de navegació">
+      <ol>
+        <li><a href="reserves.html">Les meves reserves</a></li>
+        <li aria-current="page">Entrada CF-7H2K</li>
+      </ol>
+    </nav>
+    <h1>La teva entrada</h1>
+    <article class="entrada">
+      <div class="entrada__cap">
+        <h2>El darrer projeccionista</h2>
+        <p class="petit">CineReserva · Sala 3 · 2D VOSE</p>
+      </div>
+      <div class="entrada__cos">
+        <dl class="resum">
+          <div><dt>Data</dt><dd><time datetime="2026-12-18">18/12/2026</time></dd></div>
+          <div><dt>Hora</dt><dd><time datetime="18:30">18:30</time></dd></div>
+          <div><dt>Seients</dt><dd>A6, A7</dd></div>
+          <div><dt>Total</dt><dd>17,00 €</dd></div>
+        </dl>
+      </div>
+      <div class="entrada__peu">
+        <img src="img/qr-cf-7h2k.jpg" alt="Codi QR de l'entrada CF-7H2K" width="232" height="232">
+        <p class="entrada__codi">CF-7H2K</p>
+        <p class="petit">Ensenya aquest codi a l'entrada de la sala.</p>
+      </div>
+    </article>
+    <a class="boto boto--secundari" href="reserves.html">Torna a les meves reserves</a>
+  </main>
+  <footer class="peu">
+    <p>© 2026 CineReserva</p>
+    <ul>
+      <li><a href="#">Avís legal</a></li>
+      <li><a href="#">Privacitat</a></li>
+      <li><a href="#">Contacte</a></li>
+    </ul>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registre amb errors | CineReserva</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&amp;family=Merriweather:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pagines/autenticacio.css">
+</head>
+<body>
+  <header class="capcalera">
+    <a class="salta" href="#contingut">Salta al contingut</a>
+    <a class="logo" href="index.html"><img src="img/icon-clapperboard.svg" width="24" height="24" alt=""> CineReserva</a>
+    <nav class="capcalera__nav" aria-label="Menú principal">
+      <ul>
+        <li><a href="index.html">Inici</a></li>
+        <li><a href="index.html#cartellera">Cartellera</a></li>
+      </ul>
+    </nav>
+    <div class="capcalera__accions">
+      <a class="boto boto--secundari" href="login.html">Inicia sessió</a>
+      <a class="boto boto--primari" href="registre.html" aria-current="page">Registra't</a>
+    </div>
+    <details class="menu-mobil">
+      <summary>Menú</summary>
+      <ul>
+        <li><a href="index.html">Inici</a></li>
+        <li><a href="index.html#cartellera">Cartellera</a></li>
+        <li><a href="login.html">Inicia sessió</a></li>
+        <li><a href="registre.html" aria-current="page">Registra't</a></li>
+      </ul>
+    </details>
+  </header>
+  <main id="contingut" class="autenticacio">
+    <div class="targeta-formulari targeta-formulari--gran">
+      <h1>Crea el teu compte</h1>
+      <div class="alerta alerta--error" role="alert">
+        <img src="img/icon-alert.svg" width="24" height="24" alt="">
+        <div>
+          <h2>Hi ha 4 errors al formulari</h2>
+          <ul>
+            <li><a href="#correu">El correu electrònic no és vàlid</a></li>
+            <li><a href="#contrasenya">La contrasenya és massa curta</a></li>
+            <li><a href="#repeteix">Les contrasenyes no coincideixen</a></li>
+            <li><a href="#condicions">Cal acceptar les condicions</a></li>
+          </ul>
+        </div>
+      </div>
+      <form class="formulari" action="login.html#verificacio" method="post">
+        <fieldset>
+          <legend class="visualment-amagat">Dades personals</legend>
+          <div class="camps">
+            <div class="camp">
+              <label for="nom">Nom</label>
+              <input type="text" id="nom" name="nom" placeholder="Nom" autocomplete="given-name" maxlength="50" required value="Ian">
+            </div>
+            <div class="camp">
+              <label for="cognoms">Cognoms</label>
+              <input type="text" id="cognoms" name="cognoms" placeholder="Cognoms" autocomplete="family-name" maxlength="80" required value="Membrive">
+            </div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend class="visualment-amagat">Dades d'accés</legend>
+          <div class="camp">
+            <label for="correu">Correu electrònic</label>
+            <input type="email" id="correu" name="correu" placeholder="exemple@correu.cat" autocomplete="email" maxlength="100" required value="ian.membrive@" aria-invalid="true" aria-describedby="error-correu">
+            <p class="camp__error" id="error-correu">Escriu un correu vàlid, per exemple nom@domini.cat.</p>
+          </div>
+          <div class="camp">
+            <label for="contrasenya">Contrasenya</label>
+            <input type="password" id="contrasenya" name="contrasenya" autocomplete="new-password" minlength="8" maxlength="64" pattern="(?=.*[A-Za-z])(?=.*[0-9]).{8,}" title="Mínim 8 caràcters amb lletres i números" required aria-invalid="true" aria-describedby="ajuda-contrasenya error-contrasenya">
+            <p class="camp__ajuda" id="ajuda-contrasenya">Mínim 8 caràcters amb lletres i números.</p>
+            <p class="camp__error" id="error-contrasenya">La contrasenya és massa curta.</p>
+          </div>
+          <div class="camp">
+            <label for="repeteix">Repeteix la contrasenya</label>
+            <input type="password" id="repeteix" name="repeteix" autocomplete="new-password" minlength="8" maxlength="64" required aria-invalid="true" aria-describedby="error-repeteix">
+            <p class="camp__error" id="error-repeteix">Les contrasenyes no coincideixen.</p>
+          </div>
+        </fieldset>
+        <div class="casella">
+          <input type="checkbox" id="condicions" name="condicions" required aria-invalid="true" aria-describedby="error-condicions">
+          <label for="condicions">Accepto les condicions d'ús i la política de privacitat</label>
+        </div>
+        <p class="camp__error" id="error-condicions">Has d'acceptar les condicions per crear el compte.</p>
+        <button class="boto boto--primari" type="submit">Crea el compte</button>
+      </form>
+      <p class="amb-enllac">Ja tens compte? <a href="login.html">Inicia sessió</a></p>
+    </div>
+  </main>
+  <footer class="peu">
+    <p>© 2026 CineReserva</p>
+    <ul>
+      <li><a href="#">Avís legal</a></li>
+      <li><a href="#">Privacitat</a></li>
+      <li><a href="#">Contacte</a></li>
+    </ul>
+  </footer>
+</body>
+</html>

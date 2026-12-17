@@ -1,0 +1,135 @@
+.reserva-seients {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--espai-32);
+  align-items: start;
+}
+
+.sala {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espai-32);
+  min-width: 0;
+}
+
+.sala fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.mapa {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--espai-32);
+  overflow-x: auto;
+  padding: var(--espai-16) 0;
+}
+
+.pantalla {
+  width: 100%;
+  max-width: var(--amplada-pantalla);
+  padding: var(--espai-12) 0;
+  background: var(--color-vora);
+  border: var(--vora-fina) solid var(--color-text-secundari);
+  border-radius: var(--radi-petit);
+  text-align: center;
+  font-size: var(--mida-petit);
+  font-weight: 500;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.seients {
+  display: grid;
+  grid-template-columns: var(--amplada-lletra) repeat(8, var(--mida-seient)) var(--amplada-passadis) repeat(8, var(--mida-seient));
+  gap: var(--espai-8);
+  align-items: center;
+}
+
+.seients .fila {
+  font-size: var(--mida-petit);
+  font-weight: 500;
+  color: var(--color-text-secundari);
+}
+
+.seients input,
+.llegenda span {
+  width: var(--mida-seient);
+  height: var(--mida-seient);
+  margin: 0;
+  appearance: none;
+  background: var(--color-primari) no-repeat center;
+  border: var(--vora-fina) solid var(--color-text-descripcio);
+  border-radius: var(--radi-seient) var(--radi-seient) var(--radi-mini) var(--radi-mini);
+}
+
+.seients input {
+  cursor: pointer;
+}
+
+.seients input:hover:enabled {
+  border-color: var(--color-accent);
+}
+
+.seients .vip,
+.llegenda .vip {
+  background-image: url("../../img/seat-vip.svg");
+  border: var(--vora-gruixuda) solid var(--color-accent);
+}
+
+.seients .adaptat,
+.llegenda .adaptat {
+  background-image: url("../../img/seat-adapted.svg");
+  border: var(--vora-gruixuda) solid var(--color-info);
+}
+
+.seients input:checked,
+.llegenda .triat {
+  background-color: var(--color-blanc);
+  background-image: url("../../img/seat-selected.svg");
+  border-color: var(--color-blanc);
+}
+
+.seients input:disabled,
+.llegenda .ocupat {
+  background-color: var(--color-vora);
+  background-image: url("../../img/seat-occupied.svg");
+  border-color: var(--color-text-secundari);
+  cursor: not-allowed;
+}
+
+.llegenda {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espai-8) var(--espai-24);
+  padding: 0;
+  list-style: none;
+  font-size: var(--mida-petit);
+  font-weight: 500;
+  color: var(--color-text-descripcio);
+}
+
+.llegenda li {
+  display: flex;
+  align-items: center;
+  gap: var(--espai-8);
+}
+
+.resum-reserva p {
+  color: var(--color-text-descripcio);
+}
+
+.resum-reserva .import {
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+@media (min-width: 1440px) {
+  .reserva-seients {
+    grid-template-columns: minmax(0, 1fr) var(--amplada-resum);
+    gap: var(--espai-48);
+  }
+}

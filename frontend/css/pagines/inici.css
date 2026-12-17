@@ -1,0 +1,50 @@
+main.inici {
+  max-width: none;
+  padding: 0;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--espai-16);
+  padding: var(--espai-48) var(--espai-16);
+  background: var(--color-superficie);
+}
+
+.hero p {
+  max-width: var(--amplada-text);
+  color: var(--color-text-descripcio);
+}
+
+.hero .grup-botons {
+  padding-top: var(--espai-8);
+}
+
+.inici .seccio {
+  max-width: var(--amplada-contingut);
+  margin: 0 auto;
+  padding: var(--espai-32) var(--espai-16);
+}
+
+#sense-resultats {
+  display: none;
+}
+
+#sense-resultats:target {
+  display: flex;
+}
+
+main:has(#sense-resultats:target) .graella {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .hero {
+    padding: var(--espai-80) var(--espai-48);
+  }
+
+  .inici .seccio {
+    padding: var(--espai-48);
+  }
+}

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Les meves reserves | CineReserva</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&amp;family=Merriweather:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pagines/reserves.css">
+</head>
+<body>
+  <header class="capcalera">
+    <a class="salta" href="#contingut">Salta al contingut</a>
+    <a class="logo" href="index.html"><img src="img/icon-clapperboard.svg" width="24" height="24" alt=""> CineReserva</a>
+    <nav class="capcalera__nav" aria-label="Menú principal">
+      <ul>
+        <li><a href="index.html">Inici</a></li>
+        <li><a href="index.html#cartellera">Cartellera</a></li>
+        <li><a href="reserves.html" aria-current="page">Les meves reserves</a></li>
+      </ul>
+    </nav>
+    <div class="capcalera__accions">
+      <a class="usuari" href="perfil.html"><img src="img/icon-user.svg" width="20" height="20" alt=""> Ian Membrive</a>
+      <a class="tanca-sessio" href="index.html"><img src="img/icon-log-out.svg" width="16" height="16" alt=""> Tanca sessió</a>
+    </div>
+    <details class="menu-mobil">
+      <summary>Menú</summary>
+      <ul>
+        <li><a href="index.html">Inici</a></li>
+        <li><a href="index.html#cartellera">Cartellera</a></li>
+        <li><a href="reserves.html" aria-current="page">Les meves reserves</a></li>
+        <li><a href="perfil.html">El meu perfil</a></li>
+        <li><a href="index.html">Tanca sessió</a></li>
+      </ul>
+    </details>
+  </header>
+  <main id="contingut" class="amb-menu">
+    <nav class="menu-lateral" aria-label="El meu compte">
+      <p>Ian Membrive</p>
+      <ul>
+        <li><a href="perfil.html">Dades personals</a></li>
+        <li><a href="reserves.html" aria-current="page">Historial de reserves</a></li>
+        <li><a href="perfil.html#contrasenya">Canvia la contrasenya</a></li>
+      </ul>
+    </nav>
+    <div class="contingut">
+      <h1>Historial de reserves</h1>
+
+      <section class="seccio" aria-labelledby="titol-actives">
+        <h2 id="titol-actives">Reserves actives</h2>
+        <div class="taula-contenidor">
+          <table class="taula">
+            <caption class="visualment-amagat">Reserves actives</caption>
+            <thead>
+              <tr>
+                <th scope="col">Codi</th>
+                <th scope="col">Pel·lícula</th>
+                <th scope="col">Data i hora</th>
+                <th scope="col">Seients</th>
+                <th scope="col">Estat</th>
+                <th scope="col">Accions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">CF-7H2K</th>
+                <td data-etiqueta="Pel·lícula">El darrer projeccionista</td>
+                <td data-etiqueta="Data i hora"><time datetime="2026-12-18T18:30">18/12 18:30</time></td>
+                <td data-etiqueta="Seients">A6 A7</td>
+                <td data-etiqueta="Estat" class="estat--activa">Activa</td>
+                <td>
+                  <form class="accions" action="reserves.html" method="post">
+                    <a class="enllac" href="entrada.html">Veure entrada</a>
+                    <button class="enllac" type="submit" name="cancella" value="CF-7H2K">Cancel·la</button>
+                  </form>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">CF-3QZ9</th>
+                <td data-etiqueta="Pel·lícula">Ombres de Montjuïc</td>
+                <td data-etiqueta="Data i hora"><time datetime="2026-12-17T21:15">17/12 21:15</time></td>
+                <td data-etiqueta="Seients">C3</td>
+                <td data-etiqueta="Estat" class="estat--activa">Activa</td>
+                <td>
+                  <div class="accions">
+                    <a class="enllac" href="entrada.html">Veure entrada</a>
+                    <button class="enllac" type="button" disabled aria-describedby="no-cancella">Cancel·la</button>
+                  </div>
+                  <span class="no-cancella" id="no-cancella">Només es pot cancel·lar fins a 2 hores abans de la sessió.</span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="seccio" aria-labelledby="titol-passades">
+        <h2 id="titol-passades">Reserves passades</h2>
+        <div class="taula-contenidor">
+          <table class="taula">
+            <caption class="visualment-amagat">Reserves passades</caption>
+            <thead>
+              <tr>
+                <th scope="col">Codi</th>
+                <th scope="col">Pel·lícula</th>
+                <th scope="col">Data i hora</th>
+                <th scope="col">Seients</th>
+                <th scope="col">Estat</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">CF-8LM1</th>
+                <td data-etiqueta="Pel·lícula">Llum de tardor</td>
+                <td data-etiqueta="Data i hora"><time datetime="2026-11-28T17:15">28/11 17:15</time></td>
+                <td data-etiqueta="Seients">F10 F11</td>
+                <td data-etiqueta="Estat" class="estat--passada">Passada</td>
+              </tr>
+              <tr>
+                <th scope="row">QTD-8532</th>
+                <td data-etiqueta="Pel·lícula">Operació Tibidabo</td>
+                <td data-etiqueta="Data i hora"><time datetime="2026-11-14T22:00">14/11 22:00</time></td>
+                <td data-etiqueta="Seients">G3</td>
+                <td data-etiqueta="Estat" class="estat--cancellada">Cancel·lada</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <div class="estat-buit" id="sense-reserves">
+        <p>Encara no tens cap reserva.</p>
+        <a class="boto boto--primari" href="index.html#cartellera">Consulta la cartellera</a>
+      </div>
+    </div>
+  </main>
+  <footer class="peu">
+    <p>© 2026 CineReserva</p>
+    <ul>
+      <li><a href="#">Avís legal</a></li>
+      <li><a href="#">Privacitat</a></li>
+      <li><a href="#">Contacte</a></li>
+    </ul>
+  </footer>
+</body>
+</html>

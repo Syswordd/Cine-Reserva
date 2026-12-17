@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tauler d'administració | CineReserva</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&amp;family=Merriweather:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pagines/admin.css">
+</head>
+<body>
+  <header class="capcalera">
+    <a class="salta" href="#contingut">Salta al contingut</a>
+    <a class="logo" href="index.html"><img src="../img/icon-clapperboard.svg" width="24" height="24" alt=""> CineReserva</a>
+    <span class="etiqueta-admin">Admin</span>
+    <div class="capcalera__accions">
+      <span class="usuari"><img src="../img/icon-user.svg" width="20" height="20" alt=""> Administrador</span>
+      <a class="tanca-sessio" href="../index.html"><img src="../img/icon-log-out.svg" width="16" height="16" alt=""> Tanca sessió</a>
+    </div>
+    <details class="menu-mobil">
+      <summary>Menú</summary>
+      <ul>
+        <li><a href="index.html" aria-current="page">Tauler</a></li>
+        <li><a href="pelicules.html">Pel·lícules</a></li>
+        <li><a href="sessions.html">Sessions</a></li>
+        <li><a href="sales.html">Sales</a></li>
+        <li><a href="usuaris.html">Usuaris</a></li>
+        <li><a href="reserves.html">Reserves</a></li>
+        <li><a href="../index.html">Tanca sessió</a></li>
+      </ul>
+    </details>
+  </header>
+  <main id="contingut" class="amb-menu admin">
+    <nav class="menu-lateral" aria-label="Menú d'administració">
+      <p>Administració</p>
+      <ul>
+        <li><a href="index.html" aria-current="page">Tauler</a></li>
+        <li><a href="pelicules.html">Pel·lícules</a></li>
+        <li><a href="sessions.html">Sessions</a></li>
+        <li><a href="sales.html">Sales</a></li>
+        <li><a href="usuaris.html">Usuaris</a></li>
+        <li><a href="reserves.html">Reserves</a></li>
+      </ul>
+    </nav>
+    <div class="contingut">
+      <h1>Tauler</h1>
+      <ul class="indicadors">
+        <li class="panell">
+          <h2>Reserves d'avui</h2>
+          <p class="indicador">128</p>
+          <a href="reserves.html">Veure reserves</a>
+        </li>
+        <li class="panell">
+          <h2>Ocupació mitjana</h2>
+          <p class="indicador">74 %</p>
+          <a href="sessions.html">Veure sessions</a>
+        </li>
+        <li class="panell">
+          <h2>Pel·lícules en cartell</h2>
+          <p class="indicador">8</p>
+          <a href="pelicules.html">Veure pel·lícules</a>
+        </li>
+        <li class="panell">
+          <h2>Usuaris nous</h2>
+          <p class="indicador">23</p>
+          <a href="usuaris.html">Veure usuaris</a>
+        </li>
+      </ul>
+      <section class="seccio" aria-labelledby="titol-accessos">
+        <h2 id="titol-accessos" class="subtitol">Accessos directes</h2>
+        <div class="grup-botons">
+          <a class="boto boto--primari" href="pelicula-form.html">+ Nova pel·lícula</a>
+          <a class="boto boto--secundari" href="sessio-form.html">+ Nova sessió</a>
+          <a class="boto boto--secundari" href="sala-form.html">+ Nova sala</a>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="peu">
+    <p>© 2026 CineReserva</p>
+    <ul>
+      <li><a href="#">Avís legal</a></li>
+      <li><a href="#">Privacitat</a></li>
+      <li><a href="#">Contacte</a></li>
+    </ul>
+  </footer>
+</body>
+</html>

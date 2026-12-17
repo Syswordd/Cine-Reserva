@@ -3,87 +3,204 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CineReserva | Inici</title>
+  <title>Inici | CineReserva</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&amp;family=Merriweather:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pagines/inici.css">
 </head>
 <body>
-  <!-- P-01 Inici de la pàgina · escriptori -->
   <header class="capcalera">
-    <div class="capcalera__esquerra">
-      <a class="logo" href="index.html" aria-label="CineReserva, inici">
-        <img src="img/icon-clapperboard.svg" width="24" height="24" alt="">
-        <span class="logo__text">CineReserva</span>
-      </a>
-      <nav class="nav" aria-label="Navegació principal">
-        <a href="index.html" aria-current="page">Inici</a>
-        <a href="cartellera.html">Cartellera</a>
-      </nav>
-    </div>
+    <a class="salta" href="#contingut">Salta al contingut</a>
+    <a class="logo" href="index.html"><img src="img/icon-clapperboard.svg" width="24" height="24" alt=""> CineReserva</a>
+    <nav class="capcalera__nav" aria-label="Menú principal">
+      <ul>
+        <li><a href="index.html" aria-current="page">Inici</a></li>
+        <li><a href="index.html#cartellera">Cartellera</a></li>
+      </ul>
+    </nav>
     <div class="capcalera__accions">
-      <a class="btn btn--secundari" href="login.html">Inicia sessió</a>
-      <a class="btn btn--primari" href="registre.html">Registra't</a>
+      <a class="boto boto--secundari" href="login.html">Inicia sessió</a>
+      <a class="boto boto--primari" href="registre.html">Registra't</a>
     </div>
+    <details class="menu-mobil">
+      <summary>Menú</summary>
+      <ul>
+        <li><a href="index.html" aria-current="page">Inici</a></li>
+        <li><a href="index.html#cartellera">Cartellera</a></li>
+        <li><a href="login.html">Inicia sessió</a></li>
+        <li><a href="registre.html">Registra't</a></li>
+      </ul>
+    </details>
   </header>
-
-  <main>
+  <main id="contingut" class="inici">
     <section class="hero">
-      <h1 class="h1">Estrenes aquesta setmana</h1>
-      <p class="text">Reserva les teves entrades en tres passos, sense cues.</p>
-      <div class="hero__accions">
-        <a class="btn btn--primari" href="cartellera.html">Veure cartellera</a>
-        <a class="btn btn--secundari" href="registre.html">Crea un compte</a>
+      <h1>Estrenes aquesta setmana</h1>
+      <p>Reserva les teves entrades en tres passos, sense cues.</p>
+      <div class="grup-botons">
+        <a class="boto boto--primari" href="#cartellera">Veure cartellera</a>
+        <a class="boto boto--secundari" href="registre.html">Crea un compte</a>
       </div>
     </section>
 
-    <section class="contingut--48 pila gap-24">
-      <h2 class="h2">Pel·lícules destacades</h2>
-      <div class="graella-pellicules">
-        <article class="targeta-pellicula">
-          <div class="targeta-pellicula__cartell"><img src="img/icon-image.svg" width="48" height="48" alt=""></div>
-          <div class="targeta-pellicula__contingut">
-            <h3 class="h3">Avengers: Doomsday</h3>
-            <div class="metadades"><span class="petit">118 min · Drama</span><span class="edat">+12</span></div>
-            <a class="btn btn--secundari btn--bloc" href="pellicula.html">Veure sessions</a>
-          </div>
-        </article>
-        <article class="targeta-pellicula">
-          <div class="targeta-pellicula__cartell"><img src="img/icon-image.svg" width="48" height="48" alt=""></div>
-          <div class="targeta-pellicula__contingut">
-            <h3 class="h3">The Crush</h3>
-            <div class="metadades"><span class="petit">104 min · Thriller</span><span class="edat">TP</span></div>
-            <a class="btn btn--secundari btn--bloc" href="pellicula.html">Veure sessions</a>
-          </div>
-        </article>
-        <article class="targeta-pellicula">
-          <div class="targeta-pellicula__cartell"><img src="img/icon-image.svg" width="48" height="48" alt=""></div>
-          <div class="targeta-pellicula__contingut">
-            <h3 class="h3">Fear 1996</h3>
-            <div class="metadades"><span class="petit">92 min · Animació</span><span class="edat">+16</span></div>
-            <a class="btn btn--secundari btn--bloc" href="pellicula.html">Veure sessions</a>
-          </div>
-        </article>
-        <article class="targeta-pellicula">
-          <div class="targeta-pellicula__cartell"><img src="img/icon-image.svg" width="48" height="48" alt=""></div>
-          <div class="targeta-pellicula__contingut">
-            <h3 class="h3">American psycho</h3>
-            <div class="metadades"><span class="petit">126 min · Romàntica</span><span class="edat">+18</span></div>
-            <a class="btn btn--secundari btn--bloc" href="pellicula.html">Veure sessions</a>
-          </div>
-        </article>
+    <section class="seccio" id="cartellera" aria-labelledby="titol-cartellera">
+      <h2 id="titol-cartellera">Cartellera</h2>
+      <form class="filtres" action="index.html#sense-resultats" method="get" role="search" aria-label="Cerca de pel·lícules">
+        <div class="camp camp--cerca">
+          <label for="titol">Títol</label>
+          <input type="search" id="titol" name="titol" placeholder="Cerca pel·lícula">
+        </div>
+        <div class="camp">
+          <label for="genere">Gènere</label>
+          <select id="genere" name="genere">
+            <option value="">Tots els gèneres</option>
+            <option>Acció</option>
+            <option>Animació</option>
+            <option>Drama</option>
+            <option>Romàntica</option>
+            <option>Thriller</option>
+          </select>
+        </div>
+        <div class="camp camp--data">
+          <label for="data">Data</label>
+          <input type="date" id="data" name="data" min="2026-12-18">
+        </div>
+        <div class="camp camp--data">
+          <label for="classificacio">Classificació</label>
+          <select id="classificacio" name="classificacio">
+            <option value="">Totes</option>
+            <option>TP</option>
+            <option>+7</option>
+            <option>+12</option>
+            <option>+16</option>
+            <option>+18</option>
+          </select>
+        </div>
+        <button class="boto boto--primari" type="submit">Cerca</button>
+      </form>
+      <ul class="graella">
+        <li>
+          <article class="targeta">
+            <img src="img/cartells/darrer-projeccionista.jpg" alt="Cartell de El darrer projeccionista" width="318" height="420">
+            <div class="targeta__cos">
+              <h3>El darrer projeccionista</h3>
+              <ul class="metadades">
+                <li>118 min · Drama</li>
+                <li class="edat">+12</li>
+              </ul>
+              <a class="boto boto--secundari boto--bloc" href="pelicula.html">Veure sessions<span class="visualment-amagat"> de El darrer projeccionista</span></a>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="targeta">
+            <img src="img/cartells/ombres-montjuic.jpg" alt="Cartell de Ombres de Montjuïc" width="318" height="420">
+            <div class="targeta__cos">
+              <h3>Ombres de Montjuïc</h3>
+              <ul class="metadades">
+                <li>104 min · Thriller</li>
+                <li class="edat">+16</li>
+              </ul>
+              <a class="boto boto--secundari boto--bloc" href="pelicula.html">Veure sessions<span class="visualment-amagat"> de Ombres de Montjuïc</span></a>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="targeta">
+            <img src="img/cartells/gran-fuga-gat.jpg" alt="Cartell de La gran fuga del gat" width="318" height="420">
+            <div class="targeta__cos">
+              <h3>La gran fuga del gat</h3>
+              <ul class="metadades">
+                <li>92 min · Animació</li>
+                <li class="edat">TP</li>
+              </ul>
+              <a class="boto boto--secundari boto--bloc" href="pelicula.html">Veure sessions<span class="visualment-amagat"> de La gran fuga del gat</span></a>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="targeta">
+            <img src="img/cartells/llum-tardor.jpg" alt="Cartell de Llum de tardor" width="318" height="420">
+            <div class="targeta__cos">
+              <h3>Llum de tardor</h3>
+              <ul class="metadades">
+                <li>126 min · Romàntica</li>
+                <li class="edat">+7</li>
+              </ul>
+              <a class="boto boto--secundari boto--bloc" href="pelicula.html">Veure sessions<span class="visualment-amagat"> de Llum de tardor</span></a>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="targeta">
+            <img src="img/cartells/operacio-tibidabo.jpg" alt="Cartell de Operació Tibidabo" width="318" height="420" loading="lazy">
+            <div class="targeta__cos">
+              <h3>Operació Tibidabo</h3>
+              <ul class="metadades">
+                <li>110 min · Acció</li>
+                <li class="edat">+12</li>
+              </ul>
+              <a class="boto boto--secundari boto--bloc" href="pelicula.html">Veure sessions<span class="visualment-amagat"> de Operació Tibidabo</span></a>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="targeta">
+            <img src="img/cartells/avengers-doomsday.jpg" alt="Cartell de Avengers: Doomsday" width="318" height="420" loading="lazy">
+            <div class="targeta__cos">
+              <h3>Avengers: Doomsday</h3>
+              <ul class="metadades">
+                <li>118 min · Drama</li>
+                <li class="edat">+12</li>
+              </ul>
+              <a class="boto boto--secundari boto--bloc" href="pelicula.html">Veure sessions<span class="visualment-amagat"> de Avengers: Doomsday</span></a>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="targeta">
+            <img src="img/cartells/the-crush.jpg" alt="Cartell de The Crush" width="318" height="420" loading="lazy">
+            <div class="targeta__cos">
+              <h3>The Crush</h3>
+              <ul class="metadades">
+                <li>104 min · Thriller</li>
+                <li class="edat">TP</li>
+              </ul>
+              <a class="boto boto--secundari boto--bloc" href="pelicula.html">Veure sessions<span class="visualment-amagat"> de The Crush</span></a>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="targeta">
+            <img src="img/cartells/fear-1996.jpg" alt="Cartell de Fear 1996" width="318" height="420" loading="lazy">
+            <div class="targeta__cos">
+              <h3>Fear 1996</h3>
+              <ul class="metadades">
+                <li>92 min · Animació</li>
+                <li class="edat">+16</li>
+              </ul>
+              <a class="boto boto--secundari boto--bloc" href="pelicula.html">Veure sessions<span class="visualment-amagat"> de Fear 1996</span></a>
+            </div>
+          </article>
+        </li>
+      </ul>
+      <div class="estat-buit" id="sense-resultats">
+        <p>No hi ha pel·lícules que coincideixin amb la cerca.</p>
+        <a class="boto boto--secundari" href="index.html#cartellera">Mostra totes les pel·lícules</a>
       </div>
     </section>
   </main>
-
   <footer class="peu">
-    <span class="peu__copy">© 2026 CineReserva</span>
-    <nav class="peu__enllacos" aria-label="Enllaços legals">
-      <a href="#">Avís legal</a>
-      <a href="#">Privacitat</a>
-      <a href="#">Contacte</a>
-    </nav>
+    <p>© 2026 CineReserva</p>
+    <ul>
+      <li><a href="#">Avís legal</a></li>
+      <li><a href="#">Privacitat</a></li>
+      <li><a href="#">Contacte</a></li>
+    </ul>
   </footer>
 </body>
 </html>

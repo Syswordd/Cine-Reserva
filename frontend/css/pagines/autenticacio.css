@@ -1,0 +1,40 @@
+main.autenticacio {
+  padding-top: var(--espai-64);
+  padding-bottom: var(--espai-64);
+}
+
+.targeta-formulari {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espai-16);
+  width: 100%;
+  max-width: var(--amplada-formulari);
+  margin: 0 auto;
+  padding: var(--espai-24);
+  background: var(--color-superficie);
+  border: var(--vora-fina) solid var(--color-vora);
+  border-radius: var(--radi-gran);
+}
+
+.targeta-formulari--gran {
+  max-width: var(--amplada-formulari-gran);
+}
+
+.targeta-formulari > p {
+  color: var(--color-text-descripcio);
+}
+
+.targeta-formulari .boto--primari {
+  width: 100%;
+  margin-top: var(--espai-8);
+}
+
+.amb-enllac {
+  color: var(--color-text-descripcio);
+}
+
+@media (min-width: 768px) {
+  .targeta-formulari {
+    padding: var(--espai-40);
+  }
+}

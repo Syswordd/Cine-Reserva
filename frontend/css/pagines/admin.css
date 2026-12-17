@@ -1,0 +1,75 @@
+.admin .menu-lateral {
+  display: none;
+}
+
+.indicadors {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(var(--amplada-targeta), 1fr));
+  gap: var(--espai-24);
+  padding: 0;
+  list-style: none;
+}
+
+.indicadors h2 {
+  font-size: var(--mida-h3);
+  font-weight: 400;
+}
+
+.indicador {
+  font-family: var(--font-titol);
+  font-size: var(--mida-xifra);
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.formulari-admin {
+  max-width: var(--amplada-panell);
+}
+
+.formulari-admin h2 {
+  font-size: var(--mida-h3);
+  font-weight: 400;
+}
+
+.previsualitzacio {
+  width: 100%;
+  height: var(--alcada-previsualitzacio);
+  object-fit: cover;
+  border-radius: var(--radi-petit);
+}
+
+.puja-cartell input {
+  position: absolute;
+  width: var(--vora-fina);
+  height: var(--vora-fina);
+  opacity: 0;
+}
+
+.puja-cartell input:focus-visible + label {
+  outline: var(--contorn) solid var(--color-accent);
+  outline-offset: var(--vora-gruixuda);
+}
+
+.dialeg-esborra {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  height: fit-content;
+  margin: auto;
+  box-shadow: 0 0 0 100vmax var(--color-velat);
+}
+
+.dialeg-esborra h2 {
+  font-size: var(--mida-h3);
+  font-weight: 400;
+}
+
+.dialeg-esborra:not(:target) {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .admin .menu-lateral {
+    display: flex;
+  }
+}

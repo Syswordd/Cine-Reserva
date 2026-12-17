@@ -1,0 +1,36 @@
+.guia h3 {
+  margin-top: var(--espai-8);
+}
+
+.mostres {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espai-24);
+}
+
+.mostra {
+  container: pagina / inline-size;
+  border: var(--vora-fina) dashed var(--color-vora);
+  border-radius: var(--radi-petit);
+}
+
+.mostra--mobil {
+  width: 100%;
+  max-width: var(--amplada-mostra-mobil);
+  padding-bottom: var(--espai-80);
+}
+
+.estats {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(var(--amplada-targeta), 1fr));
+  gap: var(--espai-24);
+}
+
+.mostra-targeta {
+  max-width: var(--amplada-targeta);
+}
+
+.guia .dialeg {
+  position: static;
+  margin: 0;
+}

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nova pel·lícula | CineReserva</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&amp;family=Merriweather:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pagines/admin.css">
+</head>
+<body>
+  <header class="capcalera">
+    <a class="salta" href="#contingut">Salta al contingut</a>
+    <a class="logo" href="index.html"><img src="../img/icon-clapperboard.svg" width="24" height="24" alt=""> CineReserva</a>
+    <span class="etiqueta-admin">Admin</span>
+    <div class="capcalera__accions">
+      <span class="usuari"><img src="../img/icon-user.svg" width="20" height="20" alt=""> Administrador</span>
+      <a class="tanca-sessio" href="../index.html"><img src="../img/icon-log-out.svg" width="16" height="16" alt=""> Tanca sessió</a>
+    </div>
+    <details class="menu-mobil">
+      <summary>Menú</summary>
+      <ul>
+        <li><a href="index.html">Tauler</a></li>
+        <li><a href="pelicules.html" aria-current="page">Pel·lícules</a></li>
+        <li><a href="sessions.html">Sessions</a></li>
+        <li><a href="sales.html">Sales</a></li>
+        <li><a href="usuaris.html">Usuaris</a></li>
+        <li><a href="reserves.html">Reserves</a></li>
+        <li><a href="../index.html">Tanca sessió</a></li>
+      </ul>
+    </details>
+  </header>
+  <main id="contingut" class="amb-menu admin">
+    <nav class="menu-lateral" aria-label="Menú d'administració">
+      <p>Administració</p>
+      <ul>
+        <li><a href="index.html">Tauler</a></li>
+        <li><a href="pelicules.html" aria-current="page">Pel·lícules</a></li>
+        <li><a href="sessions.html">Sessions</a></li>
+        <li><a href="sales.html">Sales</a></li>
+        <li><a href="usuaris.html">Usuaris</a></li>
+        <li><a href="reserves.html">Reserves</a></li>
+      </ul>
+    </nav>
+    <div class="contingut">
+      <h1>Nova pel·lícula</h1>
+      <form class="formulari formulari-admin panell" action="pelicules.html" method="post" enctype="multipart/form-data">
+        <h2>Fitxa de la pel·lícula</h2>
+        <img class="previsualitzacio" src="../img/cartells/darrer-projeccionista.jpg" alt="Previsualització del cartell" width="318" height="180">
+        <div class="puja-cartell">
+          <input type="file" id="cartell" name="cartell" accept="image/webp, image/jpeg" aria-describedby="ajuda-cartell" required>
+          <label class="boto boto--secundari boto--bloc" for="cartell">Puja el cartell</label>
+          <p class="camp__ajuda" id="ajuda-cartell">WebP o JPG, proporció 2:3, màxim 500 KB.</p>
+        </div>
+        <div class="camp">
+          <label for="titol">Títol</label>
+          <input type="text" id="titol" name="titol" maxlength="120" required>
+        </div>
+        <div class="camp">
+          <label for="sinopsi">Sinopsi</label>
+          <textarea id="sinopsi" name="sinopsi" maxlength="1000" placeholder="Text de la sinopsi" required></textarea>
+        </div>
+        <div class="camp">
+          <label for="durada">Durada (minuts)</label>
+          <input type="number" id="durada" name="durada" min="1" max="300" required>
+        </div>
+        <div class="camp">
+          <label for="genere">Gènere</label>
+          <select id="genere" name="genere" required>
+            <option value="">Tria un gènere</option>
+            <option>Acció</option>
+            <option>Animació</option>
+            <option>Drama</option>
+            <option>Romàntica</option>
+            <option>Thriller</option>
+          </select>
+        </div>
+        <div class="camp">
+          <label for="classificacio">Classificació</label>
+          <select id="classificacio" name="classificacio" required>
+            <option value="">Tria una classificació</option>
+            <option>TP</option>
+            <option>+7</option>
+            <option>+12</option>
+            <option>+16</option>
+            <option>+18</option>
+          </select>
+        </div>
+        <div class="casella casella--accent">
+          <input type="checkbox" id="activa" name="activa" checked>
+          <label for="activa">Activa a la cartellera</label>
+        </div>
+        <div class="grup-botons">
+          <button class="boto boto--primari" type="submit">Desa</button>
+          <a class="boto boto--secundari" href="pelicules.html">Cancel·la</a>
+        </div>
+      </form>
+    </div>
+  </main>
+  <footer class="peu">
+    <p>© 2026 CineReserva</p>
+    <ul>
+      <li><a href="#">Avís legal</a></li>
+      <li><a href="#">Privacitat</a></li>
+      <li><a href="#">Contacte</a></li>
+    </ul>
+  </footer>
+</body>
+</html>

@@ -3,312 +3,303 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CineReserva | Selecció de seients</title>
+  <title>Tria els seients | CineReserva</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&amp;family=Merriweather:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pagines/seients.css">
 </head>
 <body>
-  <!-- P-03 Selecció de seients · escriptori -->
   <header class="capcalera">
-    <div class="capcalera__esquerra">
-      <a class="logo" href="index.html" aria-label="CineReserva, inici">
-        <img src="img/icon-clapperboard.svg" width="24" height="24" alt="">
-        <span class="logo__text">CineReserva</span>
-      </a>
-      <nav class="nav" aria-label="Navegació principal">
-        <a href="index.html">Inici</a>
-        <a href="cartellera.html" aria-current="page">Cartellera</a>
-        <a href="perfil.html">Les meves reserves</a>
-      </nav>
-    </div>
-    <div class="usuari">
-      <a class="avatar" href="perfil.html" aria-label="El meu perfil"><img src="img/icon-user.svg" width="20" height="20" alt=""></a>
-      <a class="usuari__nom" href="perfil.html">Ian Membrive</a>
+    <a class="salta" href="#contingut">Salta al contingut</a>
+    <a class="logo" href="index.html"><img src="img/icon-clapperboard.svg" width="24" height="24" alt=""> CineReserva</a>
+    <nav class="capcalera__nav" aria-label="Menú principal">
+      <ul>
+        <li><a href="index.html">Inici</a></li>
+        <li><a href="index.html#cartellera" aria-current="page">Cartellera</a></li>
+        <li><a href="reserves.html">Les meves reserves</a></li>
+      </ul>
+    </nav>
+    <div class="capcalera__accions">
+      <a class="usuari" href="perfil.html"><img src="img/icon-user.svg" width="20" height="20" alt=""> Ian Membrive</a>
       <a class="tanca-sessio" href="index.html"><img src="img/icon-log-out.svg" width="16" height="16" alt=""> Tanca sessió</a>
     </div>
-  </header>
-
-  <main class="contingut dues-columnes">
-    <div class="principal pila gap-24">
-      <nav class="breadcrumb" aria-label="Ruta de navegació">
-        <a href="index.html">Inici</a> &gt; <a href="cartellera.html">Cartellera</a> &gt; <a href="pellicula.html">El darrer projeccionista</a> &gt; Seients
-      </nav>
-      <h1 class="h2">Tria els teus seients</h1>
-
-      <div class="sala">
-        <div class="pantalla">PANTALLA</div>
-        <div class="files">
-          <div class="fila-seients">
-            <span class="fila-seients__lletra"></span>
-            <button class="seient seient--adaptat" type="button" aria-label="A1 adaptat"><img src="img/seat-adapted.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--adaptat" type="button" aria-label="A2 adaptat"><img src="img/seat-adapted.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--adaptat" type="button" aria-label="A3 adaptat"><img src="img/seat-adapted.svg" width="16" height="16" alt=""></button>
-            <button class="seient" type="button" aria-label="A4 lliure"></button>
-            <button class="seient" type="button" aria-label="A5 lliure"></button>
-            <button class="seient seient--seleccionat" type="button" aria-label="A6 seleccionat" aria-pressed="true"><img src="img/seat-selected.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--seleccionat" type="button" aria-label="A7 seleccionat" aria-pressed="true"><img src="img/seat-selected.svg" width="16" height="16" alt=""></button>
-            <button class="seient" type="button" aria-label="A8 lliure"></button>
-            <span class="passadis"></span>
-            <button class="seient" type="button" aria-label="A9 lliure"></button>
-            <button class="seient" type="button" aria-label="A10 lliure"></button>
-            <button class="seient" type="button" aria-label="A11 lliure"></button>
-            <button class="seient" type="button" aria-label="A12 lliure"></button>
-            <button class="seient" type="button" aria-label="A13 lliure"></button>
-            <button class="seient seient--adaptat" type="button" aria-label="A14 adaptat"><img src="img/seat-adapted.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--adaptat" type="button" aria-label="A15 adaptat"><img src="img/seat-adapted.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--adaptat" type="button" aria-label="A16 adaptat"><img src="img/seat-adapted.svg" width="16" height="16" alt=""></button>
-          </div>
-          <div class="fila-seients">
-            <span class="fila-seients__lletra"></span>
-            <button class="seient" type="button" aria-label="B1 lliure"></button>
-            <button class="seient" type="button" aria-label="B2 lliure"></button>
-            <button class="seient" type="button" aria-label="B3 lliure"></button>
-            <button class="seient seient--ocupat" type="button" aria-label="B4 ocupat" disabled><img src="img/seat-occupied.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--ocupat" type="button" aria-label="B5 ocupat" disabled><img src="img/seat-occupied.svg" width="16" height="16" alt=""></button>
-            <button class="seient" type="button" aria-label="B6 lliure"></button>
-            <button class="seient" type="button" aria-label="B7 lliure"></button>
-            <button class="seient" type="button" aria-label="B8 lliure"></button>
-            <span class="passadis"></span>
-            <button class="seient" type="button" aria-label="B9 lliure"></button>
-            <button class="seient" type="button" aria-label="B10 lliure"></button>
-            <button class="seient" type="button" aria-label="B11 lliure"></button>
-            <button class="seient" type="button" aria-label="B12 lliure"></button>
-            <button class="seient" type="button" aria-label="B13 lliure"></button>
-            <button class="seient" type="button" aria-label="B14 lliure"></button>
-            <button class="seient" type="button" aria-label="B15 lliure"></button>
-            <button class="seient" type="button" aria-label="B16 lliure"></button>
-          </div>
-          <div class="fila-seients">
-            <span class="fila-seients__lletra"></span>
-            <button class="seient" type="button" aria-label="C1 lliure"></button>
-            <button class="seient" type="button" aria-label="C2 lliure"></button>
-            <button class="seient" type="button" aria-label="C3 lliure"></button>
-            <button class="seient" type="button" aria-label="C4 lliure"></button>
-            <button class="seient" type="button" aria-label="C5 lliure"></button>
-            <button class="seient" type="button" aria-label="C6 lliure"></button>
-            <button class="seient" type="button" aria-label="C7 lliure"></button>
-            <button class="seient" type="button" aria-label="C8 lliure"></button>
-            <span class="passadis"></span>
-            <button class="seient seient--ocupat" type="button" aria-label="C9 ocupat" disabled><img src="img/seat-occupied.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--ocupat" type="button" aria-label="C10 ocupat" disabled><img src="img/seat-occupied.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--ocupat" type="button" aria-label="C11 ocupat" disabled><img src="img/seat-occupied.svg" width="16" height="16" alt=""></button>
-            <button class="seient" type="button" aria-label="C12 lliure"></button>
-            <button class="seient" type="button" aria-label="C13 lliure"></button>
-            <button class="seient" type="button" aria-label="C14 lliure"></button>
-            <button class="seient" type="button" aria-label="C15 lliure"></button>
-            <button class="seient" type="button" aria-label="C16 lliure"></button>
-          </div>
-          <div class="fila-seients">
-            <span class="fila-seients__lletra"></span>
-            <button class="seient" type="button" aria-label="D1 lliure"></button>
-            <button class="seient seient--ocupat" type="button" aria-label="D2 ocupat" disabled><img src="img/seat-occupied.svg" width="16" height="16" alt=""></button>
-            <button class="seient" type="button" aria-label="D3 lliure"></button>
-            <button class="seient" type="button" aria-label="D4 lliure"></button>
-            <button class="seient" type="button" aria-label="D5 lliure"></button>
-            <button class="seient" type="button" aria-label="D6 lliure"></button>
-            <button class="seient" type="button" aria-label="D7 lliure"></button>
-            <button class="seient" type="button" aria-label="D8 lliure"></button>
-            <span class="passadis"></span>
-            <button class="seient" type="button" aria-label="D9 lliure"></button>
-            <button class="seient" type="button" aria-label="D10 lliure"></button>
-            <button class="seient" type="button" aria-label="D11 lliure"></button>
-            <button class="seient" type="button" aria-label="D12 lliure"></button>
-            <button class="seient" type="button" aria-label="D13 lliure"></button>
-            <button class="seient seient--ocupat" type="button" aria-label="D14 ocupat" disabled><img src="img/seat-occupied.svg" width="16" height="16" alt=""></button>
-            <button class="seient" type="button" aria-label="D15 lliure"></button>
-            <button class="seient" type="button" aria-label="D16 lliure"></button>
-          </div>
-          <div class="fila-seients">
-            <span class="fila-seients__lletra"></span>
-            <button class="seient seient--vip" type="button" aria-label="E1 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--vip" type="button" aria-label="E2 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--vip" type="button" aria-label="E3 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--vip" type="button" aria-label="E4 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--vip" type="button" aria-label="E5 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--vip" type="button" aria-label="E6 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--vip" type="button" aria-label="E7 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--vip" type="button" aria-label="E8 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-            <span class="passadis"></span>
-            <button class="seient seient--vip" type="button" aria-label="E9 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--vip" type="button" aria-label="E10 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--vip" type="button" aria-label="E11 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--vip" type="button" aria-label="E12 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--vip" type="button" aria-label="E13 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--vip" type="button" aria-label="E14 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--vip" type="button" aria-label="E15 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--vip" type="button" aria-label="E16 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-          </div>
-          <div class="fila-seients">
-            <span class="fila-seients__lletra"></span>
-            <button class="seient seient--vip" type="button" aria-label="F1 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--vip" type="button" aria-label="F2 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--vip" type="button" aria-label="F3 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--vip" type="button" aria-label="F4 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--vip" type="button" aria-label="F5 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--vip" type="button" aria-label="F6 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--ocupat" type="button" aria-label="F7 ocupat" disabled><img src="img/seat-occupied.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--ocupat" type="button" aria-label="F8 ocupat" disabled><img src="img/seat-occupied.svg" width="16" height="16" alt=""></button>
-            <span class="passadis"></span>
-            <button class="seient seient--vip" type="button" aria-label="F9 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--vip" type="button" aria-label="F10 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--vip" type="button" aria-label="F11 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--vip" type="button" aria-label="F12 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--vip" type="button" aria-label="F13 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--vip" type="button" aria-label="F14 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--vip" type="button" aria-label="F15 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--vip" type="button" aria-label="F16 VIP"><img src="img/seat-vip.svg" width="16" height="16" alt=""></button>
-          </div>
-          <div class="fila-seients">
-            <span class="fila-seients__lletra"></span>
-            <button class="seient" type="button" aria-label="G1 lliure"></button>
-            <button class="seient" type="button" aria-label="G2 lliure"></button>
-            <button class="seient" type="button" aria-label="G3 lliure"></button>
-            <button class="seient" type="button" aria-label="G4 lliure"></button>
-            <button class="seient" type="button" aria-label="G5 lliure"></button>
-            <button class="seient" type="button" aria-label="G6 lliure"></button>
-            <button class="seient" type="button" aria-label="G7 lliure"></button>
-            <button class="seient" type="button" aria-label="G8 lliure"></button>
-            <span class="passadis"></span>
-            <button class="seient" type="button" aria-label="G9 lliure"></button>
-            <button class="seient" type="button" aria-label="G10 lliure"></button>
-            <button class="seient" type="button" aria-label="G11 lliure"></button>
-            <button class="seient seient--ocupat" type="button" aria-label="G12 ocupat" disabled><img src="img/seat-occupied.svg" width="16" height="16" alt=""></button>
-            <button class="seient" type="button" aria-label="G13 lliure"></button>
-            <button class="seient" type="button" aria-label="G14 lliure"></button>
-            <button class="seient" type="button" aria-label="G15 lliure"></button>
-            <button class="seient" type="button" aria-label="G16 lliure"></button>
-          </div>
-          <div class="fila-seients">
-            <span class="fila-seients__lletra"></span>
-            <button class="seient" type="button" aria-label="H1 lliure"></button>
-            <button class="seient" type="button" aria-label="H2 lliure"></button>
-            <button class="seient seient--ocupat" type="button" aria-label="H3 ocupat" disabled><img src="img/seat-occupied.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--ocupat" type="button" aria-label="H4 ocupat" disabled><img src="img/seat-occupied.svg" width="16" height="16" alt=""></button>
-            <button class="seient seient--ocupat" type="button" aria-label="H5 ocupat" disabled><img src="img/seat-occupied.svg" width="16" height="16" alt=""></button>
-            <button class="seient" type="button" aria-label="H6 lliure"></button>
-            <button class="seient" type="button" aria-label="H7 lliure"></button>
-            <button class="seient" type="button" aria-label="H8 lliure"></button>
-            <span class="passadis"></span>
-            <button class="seient" type="button" aria-label="H9 lliure"></button>
-            <button class="seient" type="button" aria-label="H10 lliure"></button>
-            <button class="seient" type="button" aria-label="H11 lliure"></button>
-            <button class="seient" type="button" aria-label="H12 lliure"></button>
-            <button class="seient" type="button" aria-label="H13 lliure"></button>
-            <button class="seient" type="button" aria-label="H14 lliure"></button>
-            <button class="seient" type="button" aria-label="H15 lliure"></button>
-            <button class="seient" type="button" aria-label="H16 lliure"></button>
-          </div>
-          <div class="fila-seients">
-            <span class="fila-seients__lletra"></span>
-            <button class="seient" type="button" aria-label="I1 lliure"></button>
-            <button class="seient" type="button" aria-label="I2 lliure"></button>
-            <button class="seient" type="button" aria-label="I3 lliure"></button>
-            <button class="seient" type="button" aria-label="I4 lliure"></button>
-            <button class="seient" type="button" aria-label="I5 lliure"></button>
-            <button class="seient" type="button" aria-label="I6 lliure"></button>
-            <button class="seient" type="button" aria-label="I7 lliure"></button>
-            <button class="seient" type="button" aria-label="I8 lliure"></button>
-            <span class="passadis"></span>
-            <button class="seient" type="button" aria-label="I9 lliure"></button>
-            <button class="seient seient--ocupat" type="button" aria-label="I10 ocupat" disabled><img src="img/seat-occupied.svg" width="16" height="16" alt=""></button>
-            <button class="seient" type="button" aria-label="I11 lliure"></button>
-            <button class="seient" type="button" aria-label="I12 lliure"></button>
-            <button class="seient" type="button" aria-label="I13 lliure"></button>
-            <button class="seient" type="button" aria-label="I14 lliure"></button>
-            <button class="seient" type="button" aria-label="I15 lliure"></button>
-            <button class="seient" type="button" aria-label="I16 lliure"></button>
-          </div>
-          <div class="fila-seients">
-            <span class="fila-seients__lletra"></span>
-            <button class="seient seient--ocupat" type="button" aria-label="J1 ocupat" disabled><img src="img/seat-occupied.svg" width="16" height="16" alt=""></button>
-            <button class="seient" type="button" aria-label="J2 lliure"></button>
-            <button class="seient" type="button" aria-label="J3 lliure"></button>
-            <button class="seient" type="button" aria-label="J4 lliure"></button>
-            <button class="seient" type="button" aria-label="J5 lliure"></button>
-            <button class="seient" type="button" aria-label="J6 lliure"></button>
-            <button class="seient" type="button" aria-label="J7 lliure"></button>
-            <button class="seient" type="button" aria-label="J8 lliure"></button>
-            <span class="passadis"></span>
-            <button class="seient" type="button" aria-label="J9 lliure"></button>
-            <button class="seient" type="button" aria-label="J10 lliure"></button>
-            <button class="seient" type="button" aria-label="J11 lliure"></button>
-            <button class="seient" type="button" aria-label="J12 lliure"></button>
-            <button class="seient" type="button" aria-label="J13 lliure"></button>
-            <button class="seient" type="button" aria-label="J14 lliure"></button>
-            <button class="seient" type="button" aria-label="J15 lliure"></button>
-            <button class="seient seient--ocupat" type="button" aria-label="J16 ocupat" disabled><img src="img/seat-occupied.svg" width="16" height="16" alt=""></button>
-          </div>
-          <div class="fila-seients">
-            <span class="fila-seients__lletra"></span>
-            <button class="seient" type="button" aria-label="K1 lliure"></button>
-            <button class="seient" type="button" aria-label="K2 lliure"></button>
-            <button class="seient" type="button" aria-label="K3 lliure"></button>
-            <button class="seient" type="button" aria-label="K4 lliure"></button>
-            <button class="seient" type="button" aria-label="K5 lliure"></button>
-            <button class="seient" type="button" aria-label="K6 lliure"></button>
-            <button class="seient" type="button" aria-label="K7 lliure"></button>
-            <button class="seient seient--ocupat" type="button" aria-label="K8 ocupat" disabled><img src="img/seat-occupied.svg" width="16" height="16" alt=""></button>
-            <span class="passadis"></span>
-            <button class="seient seient--ocupat" type="button" aria-label="K9 ocupat" disabled><img src="img/seat-occupied.svg" width="16" height="16" alt=""></button>
-            <button class="seient" type="button" aria-label="K10 lliure"></button>
-            <button class="seient" type="button" aria-label="K11 lliure"></button>
-            <button class="seient" type="button" aria-label="K12 lliure"></button>
-            <button class="seient" type="button" aria-label="K13 lliure"></button>
-            <button class="seient" type="button" aria-label="K14 lliure"></button>
-            <button class="seient" type="button" aria-label="K15 lliure"></button>
-            <button class="seient" type="button" aria-label="K16 lliure"></button>
-          </div>
-          <div class="fila-seients">
-            <span class="fila-seients__lletra"></span>
-            <button class="seient" type="button" aria-label="L1 lliure"></button>
-            <button class="seient" type="button" aria-label="L2 lliure"></button>
-            <button class="seient" type="button" aria-label="L3 lliure"></button>
-            <button class="seient" type="button" aria-label="L4 lliure"></button>
-            <button class="seient" type="button" aria-label="L5 lliure"></button>
-            <button class="seient" type="button" aria-label="L6 lliure"></button>
-            <button class="seient" type="button" aria-label="L7 lliure"></button>
-            <button class="seient" type="button" aria-label="L8 lliure"></button>
-            <span class="passadis"></span>
-            <button class="seient" type="button" aria-label="L9 lliure"></button>
-            <button class="seient" type="button" aria-label="L10 lliure"></button>
-            <button class="seient" type="button" aria-label="L11 lliure"></button>
-            <button class="seient" type="button" aria-label="L12 lliure"></button>
-            <button class="seient seient--ocupat" type="button" aria-label="L13 ocupat" disabled><img src="img/seat-occupied.svg" width="16" height="16" alt=""></button>
-            <button class="seient" type="button" aria-label="L14 lliure"></button>
-            <button class="seient" type="button" aria-label="L15 lliure"></button>
-            <button class="seient" type="button" aria-label="L16 lliure"></button>
-          </div>
-        </div>
-      </div>
-
-      <ul class="llegenda">
-        <li class="llegenda__item"><span class="seient"></span> Lliure</li>
-        <li class="llegenda__item"><span class="seient seient--seleccionat"><img src="img/seat-selected.svg" width="16" height="16" alt=""></span> Seleccionat</li>
-        <li class="llegenda__item"><span class="seient seient--ocupat"><img src="img/seat-occupied.svg" width="16" height="16" alt=""></span> Ocupat</li>
-        <li class="llegenda__item"><span class="seient seient--vip"><img src="img/seat-vip.svg" width="16" height="16" alt=""></span> VIP</li>
-        <li class="llegenda__item"><span class="seient seient--adaptat"><img src="img/seat-adapted.svg" width="16" height="16" alt=""></span> Adaptat</li>
+    <details class="menu-mobil">
+      <summary>Menú</summary>
+      <ul>
+        <li><a href="index.html">Inici</a></li>
+        <li><a href="index.html#cartellera" aria-current="page">Cartellera</a></li>
+        <li><a href="reserves.html">Les meves reserves</a></li>
+        <li><a href="perfil.html">El meu perfil</a></li>
+        <li><a href="index.html">Tanca sessió</a></li>
       </ul>
-    </div>
-
-    <aside class="panell panell--360">
-      <h2 class="h3">Resum de la reserva</h2>
-      <p class="text">Sessió: dissabte 18:30 · Sala 3</p>
-      <p class="text">Seients seleccionats: 2 (A6, A7)</p>
-      <p class="destacat">Import total: 17,00 €</p>
-      <a class="btn btn--primari btn--bloc" href="post-seleccio.html">Continua</a>
-      <a class="btn btn--secundari btn--bloc" href="seients.html">Buida la selecció</a>
-    </aside>
+    </details>
+  </header>
+  <main id="contingut">
+    <form class="reserva-seients" action="reserva.html" method="post">
+      <div class="sala">
+        <nav class="ruta" aria-label="Ruta de navegació">
+          <ol>
+            <li><a href="index.html">Inici</a></li>
+            <li><a href="index.html#cartellera">Cartellera</a></li>
+            <li><a href="pelicula.html">El darrer projeccionista</a></li>
+            <li aria-current="page">Seients</li>
+          </ol>
+        </nav>
+        <h1>Tria els teus seients</h1>
+        <fieldset>
+          <legend class="visualment-amagat">Seients de la sala 3, sessió de divendres a les 18:30</legend>
+          <div class="mapa">
+            <p class="pantalla">Pantalla</p>
+            <div class="seients">
+                <span class="fila" aria-hidden="true">A</span>
+                <input type="checkbox" name="seients" value="A1" class="adaptat" aria-label="Fila A, seient 1, adaptat">
+                <input type="checkbox" name="seients" value="A2" class="adaptat" aria-label="Fila A, seient 2, adaptat">
+                <input type="checkbox" name="seients" value="A3" class="adaptat" aria-label="Fila A, seient 3, adaptat">
+                <input type="checkbox" name="seients" value="A4" aria-label="Fila A, seient 4">
+                <input type="checkbox" name="seients" value="A5" aria-label="Fila A, seient 5">
+                <input type="checkbox" name="seients" value="A6" aria-label="Fila A, seient 6" checked>
+                <input type="checkbox" name="seients" value="A7" aria-label="Fila A, seient 7" checked>
+                <input type="checkbox" name="seients" value="A8" aria-label="Fila A, seient 8">
+                <span aria-hidden="true"></span>
+                <input type="checkbox" name="seients" value="A9" aria-label="Fila A, seient 9">
+                <input type="checkbox" name="seients" value="A10" aria-label="Fila A, seient 10">
+                <input type="checkbox" name="seients" value="A11" aria-label="Fila A, seient 11">
+                <input type="checkbox" name="seients" value="A12" aria-label="Fila A, seient 12">
+                <input type="checkbox" name="seients" value="A13" aria-label="Fila A, seient 13">
+                <input type="checkbox" name="seients" value="A14" class="adaptat" aria-label="Fila A, seient 14, adaptat">
+                <input type="checkbox" name="seients" value="A15" class="adaptat" aria-label="Fila A, seient 15, adaptat">
+                <input type="checkbox" name="seients" value="A16" class="adaptat" aria-label="Fila A, seient 16, adaptat">
+                <span class="fila" aria-hidden="true">B</span>
+                <input type="checkbox" name="seients" value="B1" aria-label="Fila B, seient 1">
+                <input type="checkbox" name="seients" value="B2" aria-label="Fila B, seient 2">
+                <input type="checkbox" name="seients" value="B3" aria-label="Fila B, seient 3">
+                <input type="checkbox" name="seients" value="B4" aria-label="Fila B, seient 4, ocupat" disabled>
+                <input type="checkbox" name="seients" value="B5" aria-label="Fila B, seient 5, ocupat" disabled>
+                <input type="checkbox" name="seients" value="B6" aria-label="Fila B, seient 6">
+                <input type="checkbox" name="seients" value="B7" aria-label="Fila B, seient 7">
+                <input type="checkbox" name="seients" value="B8" aria-label="Fila B, seient 8">
+                <span aria-hidden="true"></span>
+                <input type="checkbox" name="seients" value="B9" aria-label="Fila B, seient 9">
+                <input type="checkbox" name="seients" value="B10" aria-label="Fila B, seient 10">
+                <input type="checkbox" name="seients" value="B11" aria-label="Fila B, seient 11">
+                <input type="checkbox" name="seients" value="B12" aria-label="Fila B, seient 12">
+                <input type="checkbox" name="seients" value="B13" aria-label="Fila B, seient 13">
+                <input type="checkbox" name="seients" value="B14" aria-label="Fila B, seient 14">
+                <input type="checkbox" name="seients" value="B15" aria-label="Fila B, seient 15">
+                <input type="checkbox" name="seients" value="B16" aria-label="Fila B, seient 16">
+                <span class="fila" aria-hidden="true">C</span>
+                <input type="checkbox" name="seients" value="C1" aria-label="Fila C, seient 1">
+                <input type="checkbox" name="seients" value="C2" aria-label="Fila C, seient 2">
+                <input type="checkbox" name="seients" value="C3" aria-label="Fila C, seient 3">
+                <input type="checkbox" name="seients" value="C4" aria-label="Fila C, seient 4">
+                <input type="checkbox" name="seients" value="C5" aria-label="Fila C, seient 5">
+                <input type="checkbox" name="seients" value="C6" aria-label="Fila C, seient 6">
+                <input type="checkbox" name="seients" value="C7" aria-label="Fila C, seient 7">
+                <input type="checkbox" name="seients" value="C8" aria-label="Fila C, seient 8">
+                <span aria-hidden="true"></span>
+                <input type="checkbox" name="seients" value="C9" aria-label="Fila C, seient 9, ocupat" disabled>
+                <input type="checkbox" name="seients" value="C10" aria-label="Fila C, seient 10, ocupat" disabled>
+                <input type="checkbox" name="seients" value="C11" aria-label="Fila C, seient 11, ocupat" disabled>
+                <input type="checkbox" name="seients" value="C12" aria-label="Fila C, seient 12">
+                <input type="checkbox" name="seients" value="C13" aria-label="Fila C, seient 13">
+                <input type="checkbox" name="seients" value="C14" aria-label="Fila C, seient 14">
+                <input type="checkbox" name="seients" value="C15" aria-label="Fila C, seient 15">
+                <input type="checkbox" name="seients" value="C16" aria-label="Fila C, seient 16">
+                <span class="fila" aria-hidden="true">D</span>
+                <input type="checkbox" name="seients" value="D1" aria-label="Fila D, seient 1">
+                <input type="checkbox" name="seients" value="D2" aria-label="Fila D, seient 2, ocupat" disabled>
+                <input type="checkbox" name="seients" value="D3" aria-label="Fila D, seient 3">
+                <input type="checkbox" name="seients" value="D4" aria-label="Fila D, seient 4">
+                <input type="checkbox" name="seients" value="D5" aria-label="Fila D, seient 5">
+                <input type="checkbox" name="seients" value="D6" aria-label="Fila D, seient 6">
+                <input type="checkbox" name="seients" value="D7" aria-label="Fila D, seient 7">
+                <input type="checkbox" name="seients" value="D8" aria-label="Fila D, seient 8">
+                <span aria-hidden="true"></span>
+                <input type="checkbox" name="seients" value="D9" aria-label="Fila D, seient 9">
+                <input type="checkbox" name="seients" value="D10" aria-label="Fila D, seient 10">
+                <input type="checkbox" name="seients" value="D11" aria-label="Fila D, seient 11">
+                <input type="checkbox" name="seients" value="D12" aria-label="Fila D, seient 12">
+                <input type="checkbox" name="seients" value="D13" aria-label="Fila D, seient 13">
+                <input type="checkbox" name="seients" value="D14" aria-label="Fila D, seient 14, ocupat" disabled>
+                <input type="checkbox" name="seients" value="D15" aria-label="Fila D, seient 15">
+                <input type="checkbox" name="seients" value="D16" aria-label="Fila D, seient 16">
+                <span class="fila" aria-hidden="true">E</span>
+                <input type="checkbox" name="seients" value="E1" class="vip" aria-label="Fila E, seient 1, VIP">
+                <input type="checkbox" name="seients" value="E2" class="vip" aria-label="Fila E, seient 2, VIP">
+                <input type="checkbox" name="seients" value="E3" class="vip" aria-label="Fila E, seient 3, VIP">
+                <input type="checkbox" name="seients" value="E4" class="vip" aria-label="Fila E, seient 4, VIP">
+                <input type="checkbox" name="seients" value="E5" class="vip" aria-label="Fila E, seient 5, VIP">
+                <input type="checkbox" name="seients" value="E6" class="vip" aria-label="Fila E, seient 6, VIP">
+                <input type="checkbox" name="seients" value="E7" class="vip" aria-label="Fila E, seient 7, VIP">
+                <input type="checkbox" name="seients" value="E8" class="vip" aria-label="Fila E, seient 8, VIP">
+                <span aria-hidden="true"></span>
+                <input type="checkbox" name="seients" value="E9" class="vip" aria-label="Fila E, seient 9, VIP">
+                <input type="checkbox" name="seients" value="E10" class="vip" aria-label="Fila E, seient 10, VIP">
+                <input type="checkbox" name="seients" value="E11" class="vip" aria-label="Fila E, seient 11, VIP">
+                <input type="checkbox" name="seients" value="E12" class="vip" aria-label="Fila E, seient 12, VIP">
+                <input type="checkbox" name="seients" value="E13" class="vip" aria-label="Fila E, seient 13, VIP">
+                <input type="checkbox" name="seients" value="E14" class="vip" aria-label="Fila E, seient 14, VIP">
+                <input type="checkbox" name="seients" value="E15" class="vip" aria-label="Fila E, seient 15, VIP">
+                <input type="checkbox" name="seients" value="E16" class="vip" aria-label="Fila E, seient 16, VIP">
+                <span class="fila" aria-hidden="true">F</span>
+                <input type="checkbox" name="seients" value="F1" class="vip" aria-label="Fila F, seient 1, VIP">
+                <input type="checkbox" name="seients" value="F2" class="vip" aria-label="Fila F, seient 2, VIP">
+                <input type="checkbox" name="seients" value="F3" class="vip" aria-label="Fila F, seient 3, VIP">
+                <input type="checkbox" name="seients" value="F4" class="vip" aria-label="Fila F, seient 4, VIP">
+                <input type="checkbox" name="seients" value="F5" class="vip" aria-label="Fila F, seient 5, VIP">
+                <input type="checkbox" name="seients" value="F6" class="vip" aria-label="Fila F, seient 6, VIP">
+                <input type="checkbox" name="seients" value="F7" aria-label="Fila F, seient 7, ocupat" disabled>
+                <input type="checkbox" name="seients" value="F8" aria-label="Fila F, seient 8, ocupat" disabled>
+                <span aria-hidden="true"></span>
+                <input type="checkbox" name="seients" value="F9" class="vip" aria-label="Fila F, seient 9, VIP">
+                <input type="checkbox" name="seients" value="F10" class="vip" aria-label="Fila F, seient 10, VIP">
+                <input type="checkbox" name="seients" value="F11" class="vip" aria-label="Fila F, seient 11, VIP">
+                <input type="checkbox" name="seients" value="F12" class="vip" aria-label="Fila F, seient 12, VIP">
+                <input type="checkbox" name="seients" value="F13" class="vip" aria-label="Fila F, seient 13, VIP">
+                <input type="checkbox" name="seients" value="F14" class="vip" aria-label="Fila F, seient 14, VIP">
+                <input type="checkbox" name="seients" value="F15" class="vip" aria-label="Fila F, seient 15, VIP">
+                <input type="checkbox" name="seients" value="F16" class="vip" aria-label="Fila F, seient 16, VIP">
+                <span class="fila" aria-hidden="true">G</span>
+                <input type="checkbox" name="seients" value="G1" aria-label="Fila G, seient 1">
+                <input type="checkbox" name="seients" value="G2" aria-label="Fila G, seient 2">
+                <input type="checkbox" name="seients" value="G3" aria-label="Fila G, seient 3">
+                <input type="checkbox" name="seients" value="G4" aria-label="Fila G, seient 4">
+                <input type="checkbox" name="seients" value="G5" aria-label="Fila G, seient 5">
+                <input type="checkbox" name="seients" value="G6" aria-label="Fila G, seient 6">
+                <input type="checkbox" name="seients" value="G7" aria-label="Fila G, seient 7">
+                <input type="checkbox" name="seients" value="G8" aria-label="Fila G, seient 8">
+                <span aria-hidden="true"></span>
+                <input type="checkbox" name="seients" value="G9" aria-label="Fila G, seient 9">
+                <input type="checkbox" name="seients" value="G10" aria-label="Fila G, seient 10">
+                <input type="checkbox" name="seients" value="G11" aria-label="Fila G, seient 11">
+                <input type="checkbox" name="seients" value="G12" aria-label="Fila G, seient 12, ocupat" disabled>
+                <input type="checkbox" name="seients" value="G13" aria-label="Fila G, seient 13">
+                <input type="checkbox" name="seients" value="G14" aria-label="Fila G, seient 14">
+                <input type="checkbox" name="seients" value="G15" aria-label="Fila G, seient 15">
+                <input type="checkbox" name="seients" value="G16" aria-label="Fila G, seient 16">
+                <span class="fila" aria-hidden="true">H</span>
+                <input type="checkbox" name="seients" value="H1" aria-label="Fila H, seient 1">
+                <input type="checkbox" name="seients" value="H2" aria-label="Fila H, seient 2">
+                <input type="checkbox" name="seients" value="H3" aria-label="Fila H, seient 3, ocupat" disabled>
+                <input type="checkbox" name="seients" value="H4" aria-label="Fila H, seient 4, ocupat" disabled>
+                <input type="checkbox" name="seients" value="H5" aria-label="Fila H, seient 5, ocupat" disabled>
+                <input type="checkbox" name="seients" value="H6" aria-label="Fila H, seient 6">
+                <input type="checkbox" name="seients" value="H7" aria-label="Fila H, seient 7">
+                <input type="checkbox" name="seients" value="H8" aria-label="Fila H, seient 8">
+                <span aria-hidden="true"></span>
+                <input type="checkbox" name="seients" value="H9" aria-label="Fila H, seient 9">
+                <input type="checkbox" name="seients" value="H10" aria-label="Fila H, seient 10">
+                <input type="checkbox" name="seients" value="H11" aria-label="Fila H, seient 11">
+                <input type="checkbox" name="seients" value="H12" aria-label="Fila H, seient 12">
+                <input type="checkbox" name="seients" value="H13" aria-label="Fila H, seient 13">
+                <input type="checkbox" name="seients" value="H14" aria-label="Fila H, seient 14">
+                <input type="checkbox" name="seients" value="H15" aria-label="Fila H, seient 15">
+                <input type="checkbox" name="seients" value="H16" aria-label="Fila H, seient 16">
+                <span class="fila" aria-hidden="true">I</span>
+                <input type="checkbox" name="seients" value="I1" aria-label="Fila I, seient 1">
+                <input type="checkbox" name="seients" value="I2" aria-label="Fila I, seient 2">
+                <input type="checkbox" name="seients" value="I3" aria-label="Fila I, seient 3">
+                <input type="checkbox" name="seients" value="I4" aria-label="Fila I, seient 4">
+                <input type="checkbox" name="seients" value="I5" aria-label="Fila I, seient 5">
+                <input type="checkbox" name="seients" value="I6" aria-label="Fila I, seient 6">
+                <input type="checkbox" name="seients" value="I7" aria-label="Fila I, seient 7">
+                <input type="checkbox" name="seients" value="I8" aria-label="Fila I, seient 8">
+                <span aria-hidden="true"></span>
+                <input type="checkbox" name="seients" value="I9" aria-label="Fila I, seient 9">
+                <input type="checkbox" name="seients" value="I10" aria-label="Fila I, seient 10, ocupat" disabled>
+                <input type="checkbox" name="seients" value="I11" aria-label="Fila I, seient 11">
+                <input type="checkbox" name="seients" value="I12" aria-label="Fila I, seient 12">
+                <input type="checkbox" name="seients" value="I13" aria-label="Fila I, seient 13">
+                <input type="checkbox" name="seients" value="I14" aria-label="Fila I, seient 14">
+                <input type="checkbox" name="seients" value="I15" aria-label="Fila I, seient 15">
+                <input type="checkbox" name="seients" value="I16" aria-label="Fila I, seient 16">
+                <span class="fila" aria-hidden="true">J</span>
+                <input type="checkbox" name="seients" value="J1" aria-label="Fila J, seient 1, ocupat" disabled>
+                <input type="checkbox" name="seients" value="J2" aria-label="Fila J, seient 2">
+                <input type="checkbox" name="seients" value="J3" aria-label="Fila J, seient 3">
+                <input type="checkbox" name="seients" value="J4" aria-label="Fila J, seient 4">
+                <input type="checkbox" name="seients" value="J5" aria-label="Fila J, seient 5">
+                <input type="checkbox" name="seients" value="J6" aria-label="Fila J, seient 6">
+                <input type="checkbox" name="seients" value="J7" aria-label="Fila J, seient 7">
+                <input type="checkbox" name="seients" value="J8" aria-label="Fila J, seient 8">
+                <span aria-hidden="true"></span>
+                <input type="checkbox" name="seients" value="J9" aria-label="Fila J, seient 9">
+                <input type="checkbox" name="seients" value="J10" aria-label="Fila J, seient 10">
+                <input type="checkbox" name="seients" value="J11" aria-label="Fila J, seient 11">
+                <input type="checkbox" name="seients" value="J12" aria-label="Fila J, seient 12">
+                <input type="checkbox" name="seients" value="J13" aria-label="Fila J, seient 13">
+                <input type="checkbox" name="seients" value="J14" aria-label="Fila J, seient 14">
+                <input type="checkbox" name="seients" value="J15" aria-label="Fila J, seient 15">
+                <input type="checkbox" name="seients" value="J16" aria-label="Fila J, seient 16, ocupat" disabled>
+                <span class="fila" aria-hidden="true">K</span>
+                <input type="checkbox" name="seients" value="K1" aria-label="Fila K, seient 1">
+                <input type="checkbox" name="seients" value="K2" aria-label="Fila K, seient 2">
+                <input type="checkbox" name="seients" value="K3" aria-label="Fila K, seient 3">
+                <input type="checkbox" name="seients" value="K4" aria-label="Fila K, seient 4">
+                <input type="checkbox" name="seients" value="K5" aria-label="Fila K, seient 5">
+                <input type="checkbox" name="seients" value="K6" aria-label="Fila K, seient 6">
+                <input type="checkbox" name="seients" value="K7" aria-label="Fila K, seient 7">
+                <input type="checkbox" name="seients" value="K8" aria-label="Fila K, seient 8, ocupat" disabled>
+                <span aria-hidden="true"></span>
+                <input type="checkbox" name="seients" value="K9" aria-label="Fila K, seient 9, ocupat" disabled>
+                <input type="checkbox" name="seients" value="K10" aria-label="Fila K, seient 10">
+                <input type="checkbox" name="seients" value="K11" aria-label="Fila K, seient 11">
+                <input type="checkbox" name="seients" value="K12" aria-label="Fila K, seient 12">
+                <input type="checkbox" name="seients" value="K13" aria-label="Fila K, seient 13">
+                <input type="checkbox" name="seients" value="K14" aria-label="Fila K, seient 14">
+                <input type="checkbox" name="seients" value="K15" aria-label="Fila K, seient 15">
+                <input type="checkbox" name="seients" value="K16" aria-label="Fila K, seient 16">
+                <span class="fila" aria-hidden="true">L</span>
+                <input type="checkbox" name="seients" value="L1" aria-label="Fila L, seient 1">
+                <input type="checkbox" name="seients" value="L2" aria-label="Fila L, seient 2">
+                <input type="checkbox" name="seients" value="L3" aria-label="Fila L, seient 3">
+                <input type="checkbox" name="seients" value="L4" aria-label="Fila L, seient 4">
+                <input type="checkbox" name="seients" value="L5" aria-label="Fila L, seient 5">
+                <input type="checkbox" name="seients" value="L6" aria-label="Fila L, seient 6">
+                <input type="checkbox" name="seients" value="L7" aria-label="Fila L, seient 7">
+                <input type="checkbox" name="seients" value="L8" aria-label="Fila L, seient 8">
+                <span aria-hidden="true"></span>
+                <input type="checkbox" name="seients" value="L9" aria-label="Fila L, seient 9">
+                <input type="checkbox" name="seients" value="L10" aria-label="Fila L, seient 10">
+                <input type="checkbox" name="seients" value="L11" aria-label="Fila L, seient 11">
+                <input type="checkbox" name="seients" value="L12" aria-label="Fila L, seient 12">
+                <input type="checkbox" name="seients" value="L13" aria-label="Fila L, seient 13, ocupat" disabled>
+                <input type="checkbox" name="seients" value="L14" aria-label="Fila L, seient 14">
+                <input type="checkbox" name="seients" value="L15" aria-label="Fila L, seient 15">
+                <input type="checkbox" name="seients" value="L16" aria-label="Fila L, seient 16">
+            </div>
+          </div>
+        </fieldset>
+        <ul class="llegenda">
+          <li><span></span> Lliure</li>
+          <li><span class="triat"></span> Seleccionat</li>
+          <li><span class="ocupat"></span> Ocupat</li>
+          <li><span class="vip"></span> VIP</li>
+          <li><span class="adaptat"></span> Adaptat</li>
+        </ul>
+      </div>
+      <div class="panell resum-reserva">
+        <h2 class="subtitol">Resum de la reserva</h2>
+        <p>Sessió: <time datetime="2026-12-18T18:30">divendres 18:30</time> · Sala 3</p>
+        <p>Seients seleccionats: 2 (A6, A7)</p>
+        <p class="import">Import total: 17,00 €</p>
+        <button class="boto boto--primari boto--bloc" type="submit">Continua</button>
+        <button class="boto boto--secundari boto--bloc" type="reset">Buida la selecció</button>
+      </div>
+    </form>
   </main>
-
   <footer class="peu">
-    <span class="peu__copy">© 2026 CineReserva</span>
-    <nav class="peu__enllacos" aria-label="Enllaços legals">
-      <a href="#">Avís legal</a>
-      <a href="#">Privacitat</a>
-      <a href="#">Contacte</a>
-    </nav>
+    <p>© 2026 CineReserva</p>
+    <ul>
+      <li><a href="#">Avís legal</a></li>
+      <li><a href="#">Privacitat</a></li>
+      <li><a href="#">Contacte</a></li>
+    </ul>
   </footer>
 </body>
 </html>

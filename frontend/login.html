@@ -3,60 +3,78 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CineReserva | Inicia sessió</title>
+  <title>Inicia sessió | CineReserva</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&amp;family=Merriweather:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pagines/autenticacio.css">
 </head>
 <body>
-  <!-- P-04 Log in · escriptori -->
   <header class="capcalera">
-    <div class="capcalera__esquerra">
-      <a class="logo" href="index.html" aria-label="CineReserva, inici">
-        <img src="img/icon-clapperboard.svg" width="24" height="24" alt="">
-        <span class="logo__text">CineReserva</span>
-      </a>
-      <nav class="nav" aria-label="Navegació principal">
-        <a href="index.html">Inici</a>
-        <a href="cartellera.html">Cartellera</a>
-      </nav>
-    </div>
-    <div class="capcalera__accions">
-      <a class="btn btn--secundari" href="login.html">Inicia sessió</a>
-      <a class="btn btn--primari" href="registre.html">Registra't</a>
-    </div>
-  </header>
-
-  <main class="zona-centrada">
-    <form class="targeta-auth" action="perfil.html">
-      <h1 class="h1">Inicia sessió</h1>
-      <p class="text">Accedeix per gestionar les teves reserves.</p>
-      <label class="camp">
-        <span class="camp__etiqueta">Correu electrònic</span>
-        <span class="camp__control"><input type="email" name="correu" placeholder="exemple@correu.cat" required></span>
-      </label>
-      <label class="camp">
-        <span class="camp__etiqueta">Contrasenya</span>
-        <span class="camp__control">
-          <input type="password" name="contrasenya" placeholder="••••••••" required>
-          <img class="camp__icona" src="img/icon-eye.svg" width="20" height="20" alt="">
-        </span>
-      </label>
-      <label class="casella"><input type="checkbox" name="recorda"> Recorda'm en aquest dispositiu</label>
-      <button class="btn btn--primari btn--bloc" type="submit">Inicia sessió</button>
-      <a class="enllac" href="recuperar-contrasenya.html">Has oblidat la contrasenya?</a>
-      <p class="text-amb-enllac">No tens compte? <a class="enllac" href="registre.html">Registra't</a></p>
-    </form>
-  </main>
-
-  <footer class="peu">
-    <span class="peu__copy">© 2026 CineReserva</span>
-    <nav class="peu__enllacos" aria-label="Enllaços legals">
-      <a href="#">Avís legal</a>
-      <a href="#">Privacitat</a>
-      <a href="#">Contacte</a>
+    <a class="salta" href="#contingut">Salta al contingut</a>
+    <a class="logo" href="index.html"><img src="img/icon-clapperboard.svg" width="24" height="24" alt=""> CineReserva</a>
+    <nav class="capcalera__nav" aria-label="Menú principal">
+      <ul>
+        <li><a href="index.html">Inici</a></li>
+        <li><a href="index.html#cartellera">Cartellera</a></li>
+      </ul>
     </nav>
+    <div class="capcalera__accions">
+      <a class="boto boto--secundari" href="login.html" aria-current="page">Inicia sessió</a>
+      <a class="boto boto--primari" href="registre.html">Registra't</a>
+    </div>
+    <details class="menu-mobil">
+      <summary>Menú</summary>
+      <ul>
+        <li><a href="index.html">Inici</a></li>
+        <li><a href="index.html#cartellera">Cartellera</a></li>
+        <li><a href="login.html" aria-current="page">Inicia sessió</a></li>
+        <li><a href="registre.html">Registra't</a></li>
+      </ul>
+    </details>
+  </header>
+  <main id="contingut" class="autenticacio">
+    <div class="targeta-formulari">
+      <h1>Inicia sessió</h1>
+      <div class="alerta alerta--info missatge" id="verificacio" role="status">
+        <img src="img/info.svg" width="24" height="24" alt="">
+        <p><strong>T'hem enviat un correu de verificació.</strong> Obre l'enllaç del correu per activar el compte i després inicia sessió.</p>
+      </div>
+      <div class="alerta alerta--exit missatge" id="contrasenya-canviada" role="status">
+        <img src="img/exit.svg" width="24" height="24" alt="">
+        <p><strong>Contrasenya actualitzada.</strong> Ja pots iniciar sessió amb la contrasenya nova.</p>
+      </div>
+      <p>Accedeix per gestionar les teves reserves.</p>
+      <form class="formulari" action="reserves.html" method="post">
+        <div class="camp">
+          <label for="correu">Correu electrònic</label>
+          <input type="email" id="correu" name="correu" placeholder="exemple@correu.cat" autocomplete="email" maxlength="100" required>
+        </div>
+        <div class="camp">
+          <label for="contrasenya">Contrasenya</label>
+          <input type="password" id="contrasenya" name="contrasenya" autocomplete="current-password" required>
+        </div>
+        <div class="casella">
+          <input type="checkbox" id="recorda" name="recorda">
+          <label for="recorda">Recorda'm en aquest dispositiu</label>
+        </div>
+        <button class="boto boto--primari" type="submit">Inicia sessió</button>
+      </form>
+      <p><a href="recuperar.html">Has oblidat la contrasenya?</a></p>
+      <p class="amb-enllac">No tens compte? <a href="registre.html">Registra't</a></p>
+    </div>
+  </main>
+  <footer class="peu">
+    <p>© 2026 CineReserva</p>
+    <ul>
+      <li><a href="#">Avís legal</a></li>
+      <li><a href="#">Privacitat</a></li>
+      <li><a href="#">Contacte</a></li>
+    </ul>
   </footer>
 </body>
 </html>

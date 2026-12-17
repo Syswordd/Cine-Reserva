@@ -1,0 +1,132 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-fons);
+  color: var(--color-text);
+  font-family: var(--font-cos);
+  font-size: var(--mida-cos);
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-family: var(--font-titol);
+  color: var(--color-blanc);
+}
+
+h1 {
+  font-size: var(--mida-h1-mobil);
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+h2 {
+  font-size: var(--mida-h2-mobil);
+  line-height: 1.3;
+}
+
+h3 {
+  font-size: var(--mida-h3);
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+p,
+ul,
+ol,
+dl,
+dd,
+figure {
+  margin: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--color-accent);
+  text-underline-offset: var(--vora-gruixuda);
+}
+
+a:hover {
+  color: var(--color-accent-hover);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: var(--contorn) solid var(--color-accent);
+  outline-offset: var(--vora-gruixuda);
+}
+
+.salta {
+  position: absolute;
+  top: var(--espai-8);
+  left: var(--espai-16);
+  z-index: 10;
+  padding: var(--espai-12) var(--espai-16);
+  background: var(--color-accent);
+  color: var(--color-fons);
+  font-weight: 600;
+  border-radius: var(--radi-petit);
+}
+
+.salta:not(:focus) {
+  clip-path: inset(50%);
+}
+
+.visualment-amagat {
+  position: absolute;
+  width: var(--vora-fina);
+  height: var(--vora-fina);
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.petit {
+  font-size: var(--mida-petit);
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--color-text-secundari);
+}
+
+.text {
+  color: var(--color-text-descripcio);
+}
+
+.subtitol {
+  font-family: var(--font-titol);
+  font-size: var(--mida-h3);
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+@media (min-width: 768px) {
+  h1 {
+    font-size: var(--mida-h1);
+  }
+
+  h2 {
+    font-size: var(--mida-h2);
+  }
+}

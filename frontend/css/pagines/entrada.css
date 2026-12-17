@@ -1,0 +1,48 @@
+.entrada {
+  display: flex;
+  flex-direction: column;
+  max-width: var(--amplada-entrada);
+  overflow: hidden;
+  background: var(--color-superficie);
+  border: var(--vora-fina) solid var(--color-vora);
+  border-radius: var(--radi-gran);
+}
+
+.entrada__cap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espai-4);
+  padding: var(--espai-24);
+  border-bottom: var(--vora-fina) solid var(--color-vora);
+}
+
+.entrada__cap h2 {
+  font-size: var(--mida-h3);
+  font-weight: 400;
+}
+
+.entrada__cos {
+  padding: var(--espai-24);
+}
+
+.entrada__peu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--espai-12);
+  padding: var(--espai-24);
+  border-top: var(--vora-gruixuda) dashed var(--color-vora);
+}
+
+.entrada__peu img {
+  width: var(--mida-qr);
+  border-radius: var(--radi-petit);
+}
+
+.entrada__codi {
+  font-family: var(--font-codi);
+  font-size: var(--mida-codi);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--color-accent);
+}

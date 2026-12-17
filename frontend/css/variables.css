@@ -1,0 +1,95 @@
+:root {
+  --color-fons: #1a1a1a;
+  --color-superficie: #242424;
+  --color-vora: #3a3a3a;
+  --color-primari: #800020;
+  --color-primari-hover: #9a0a2c;
+  --color-accent: #d4af37;
+  --color-accent-hover: #e6c556;
+  --color-blanc: #ffffff;
+  --color-text: #e0e0e0;
+  --color-text-descripcio: #cccccc;
+  --color-text-secundari: #9a9a9a;
+  --color-info: #5aa9f0;
+  --color-exit: #3dbe7a;
+  --color-avis: #d4af37;
+  --color-error: #ff5a5f;
+  --color-error-hover: #ff7478;
+  --color-velat: rgba(0, 0, 0, 0.6);
+
+  --espai-4: 4px;
+  --espai-8: 8px;
+  --espai-12: 12px;
+  --espai-16: 16px;
+  --espai-24: 24px;
+  --espai-32: 32px;
+  --espai-40: 40px;
+  --espai-48: 48px;
+  --espai-64: 64px;
+  --espai-80: 80px;
+
+  --radi-mini: 4px;
+  --radi-petit: 8px;
+  --radi-seient: 10px;
+  --radi-gran: 16px;
+  --radi-rodo: 50%;
+
+  --ombra-targeta: 0 4px 16px rgba(0, 0, 0, 0.4);
+
+  --font-titol: "Merriweather", Georgia, serif;
+  --font-cos: "EB Garamond", Garamond, Georgia, serif;
+  --font-codi: "Courier New", Courier, monospace;
+
+  --mida-h1: 40px;
+  --mida-h1-mobil: 30px;
+  --mida-h2: 30px;
+  --mida-h2-mobil: 24px;
+  --mida-h3: 22px;
+  --mida-logo: 24px;
+  --mida-cos: 16px;
+  --mida-petit: 14px;
+  --mida-codi: 32px;
+  --mida-xifra: 40px;
+
+  --vora-fina: 1px;
+  --vora-casella: 1.5px;
+  --vora-gruixuda: 2px;
+  --vora-alerta: 4px;
+  --contorn: 3px;
+
+  --mida-boto: 40px;
+  --mida-tactil: 44px;
+  --mida-camp: 44px;
+  --mida-icona-petita: 16px;
+  --mida-icona: 20px;
+  --mida-icona-gran: 24px;
+  --mida-avatar: 36px;
+  --mida-seient: 32px;
+  --mida-casella: 20px;
+  --mida-confirmat: 72px;
+  --mida-qr: 200px;
+
+  --alcada-capcalera: 72px;
+  --alcada-peu: 80px;
+  --alcada-textarea: 120px;
+  --alcada-previsualitzacio: 180px;
+
+  --amplada-contingut: 1440px;
+  --amplada-text: 800px;
+  --amplada-formulari: 520px;
+  --amplada-formulari-gran: 600px;
+  --amplada-targeta: 260px;
+  --amplada-cartell: 340px;
+  --amplada-lateral: 260px;
+  --amplada-resum: 360px;
+  --amplada-panell: 400px;
+  --amplada-pantalla: 560px;
+  --amplada-cerca: 360px;
+  --amplada-selector: 240px;
+  --amplada-data: 200px;
+  --amplada-entrada: 480px;
+  --amplada-dialeg: 440px;
+  --amplada-mostra-mobil: 360px;
+  --amplada-passadis: 24px;
+  --amplada-lletra: 16px;
+}

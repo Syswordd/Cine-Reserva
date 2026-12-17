@@ -1,0 +1,83 @@
+.fitxa-pelicula {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--espai-32);
+  align-items: start;
+}
+
+.cartell {
+  width: 100%;
+  max-width: var(--amplada-cartell);
+  aspect-ratio: 340 / 500;
+  object-fit: cover;
+  border-radius: var(--radi-gran);
+}
+
+.fitxa {
+  display: flex;
+  flex-wrap: wrap;
+  font-size: var(--mida-petit);
+  color: var(--color-text-secundari);
+}
+
+.fitxa dt::after {
+  content: ":\00a0";
+}
+
+.fitxa dd:not(:last-child)::after {
+  content: "\00a0·\00a0";
+}
+
+.dies {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espai-24);
+}
+
+.pestanyes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espai-12);
+  padding: 0;
+  list-style: none;
+}
+
+.pestanyes a {
+  border-color: var(--color-text);
+  color: var(--color-text);
+}
+
+.dia {
+  display: none;
+}
+
+.dia:target,
+.dies:not(:has(.dia:target)) .dia:first-of-type {
+  display: block;
+}
+
+.dies:not(:has(.dia:target)) .pestanyes li:first-child a,
+.dies:has(#dia-18:target) a[href="#dia-18"],
+.dies:has(#dia-19:target) a[href="#dia-19"],
+.dies:has(#dia-20:target) a[href="#dia-20"] {
+  background: var(--color-primari);
+  border-color: var(--color-primari);
+  color: var(--color-blanc);
+}
+
+.dia .enllac {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--mida-tactil);
+}
+
+.completa {
+  color: var(--color-text-secundari);
+}
+
+@media (min-width: 768px) {
+  .fitxa-pelicula {
+    grid-template-columns: var(--amplada-cartell) minmax(0, 1fr);
+    gap: var(--espai-48);
+  }
+}

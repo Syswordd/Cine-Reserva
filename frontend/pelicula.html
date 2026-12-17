@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>El darrer projeccionista | CineReserva</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&amp;family=Merriweather:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pagines/pelicula.css">
+</head>
+<body>
+  <header class="capcalera">
+    <a class="salta" href="#contingut">Salta al contingut</a>
+    <a class="logo" href="index.html"><img src="img/icon-clapperboard.svg" width="24" height="24" alt=""> CineReserva</a>
+    <nav class="capcalera__nav" aria-label="Menú principal">
+      <ul>
+        <li><a href="index.html">Inici</a></li>
+        <li><a href="index.html#cartellera" aria-current="page">Cartellera</a></li>
+      </ul>
+    </nav>
+    <div class="capcalera__accions">
+      <a class="boto boto--secundari" href="login.html">Inicia sessió</a>
+      <a class="boto boto--primari" href="registre.html">Registra't</a>
+    </div>
+    <details class="menu-mobil">
+      <summary>Menú</summary>
+      <ul>
+        <li><a href="index.html">Inici</a></li>
+        <li><a href="index.html#cartellera" aria-current="page">Cartellera</a></li>
+        <li><a href="login.html">Inicia sessió</a></li>
+        <li><a href="registre.html">Registra't</a></li>
+      </ul>
+    </details>
+  </header>
+  <main id="contingut">
+    <nav class="ruta" aria-label="Ruta de navegació">
+      <ol>
+        <li><a href="index.html#cartellera">Cartellera</a></li>
+        <li aria-current="page">El darrer projeccionista</li>
+      </ol>
+    </nav>
+
+    <div class="fitxa-pelicula">
+      <img class="cartell" src="img/cartells/darrer-projeccionista.jpg" alt="Cartell d'El darrer projeccionista" width="340" height="500">
+      <div class="pila">
+        <h1>El darrer projeccionista</h1>
+        <dl class="fitxa">
+          <dt>Durada</dt>
+          <dd>118 min</dd>
+          <dt>Gènere</dt>
+          <dd>Drama</dd>
+          <dt>Classificació</dt>
+          <dd>+12</dd>
+          <dt>Idioma</dt>
+          <dd>VOSE</dd>
+        </dl>
+        <h2 class="subtitol">Sinopsi</h2>
+        <p class="text">Quan l'últim cinema de barri del Poble-sec anuncia que tancarà, en Ramon, el projeccionista de sempre, decideix programar una darrera setmana de sessions amb les pel·lícules que han marcat la vida dels veïns.</p>
+        <h2 class="subtitol">Sessions</h2>
+        <div class="dies">
+          <ul class="pestanyes">
+            <li><a class="boto boto--secundari" href="#dia-18">Divendres 18/12</a></li>
+            <li><a class="boto boto--secundari" href="#dia-19">Dissabte 19/12</a></li>
+            <li><a class="boto boto--secundari" href="#dia-20">Diumenge 20/12</a></li>
+          </ul>
+          <div class="dia" id="dia-18">
+            <div class="taula-contenidor">
+              <table class="taula">
+                <caption class="visualment-amagat">Sessions del <time datetime="2026-12-18">divendres 18 de desembre</time></caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Hora</th>
+                    <th scope="col">Sala</th>
+                    <th scope="col">Format</th>
+                    <th scope="col">Places lliures</th>
+                    <th scope="col">Preu</th>
+                    <th scope="col">Acció</th>
+                  </tr>
+                </thead>
+                <tbody>
+                <tr>
+                  <th scope="row"><time datetime="2026-12-18T16:00">16:00</time></th>
+                  <td>Sala 1</td>
+                  <td>2D</td>
+                  <td>34</td>
+                  <td>8,00 €</td>
+                  <td class="completa">Començada</td>
+                </tr>
+                <tr>
+                  <th scope="row"><time datetime="2026-12-18T18:30">18:30</time></th>
+                  <td>Sala 3</td>
+                  <td>2D VOSE</td>
+                  <td>12</td>
+                  <td>8,50 €</td>
+                  <td><a class="enllac" href="seients.html">Reserva<span class="visualment-amagat"> la sessió de les 18:30</span></a></td>
+                </tr>
+                <tr>
+                  <th scope="row"><time datetime="2026-12-18T21:15">21:15</time></th>
+                  <td>Sala 2</td>
+                  <td>3D</td>
+                  <td>0</td>
+                  <td>9,00 €</td>
+                  <td class="completa">Completa</td>
+                </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="dia" id="dia-19">
+            <div class="taula-contenidor">
+              <table class="taula">
+                <caption class="visualment-amagat">Sessions del <time datetime="2026-12-19">dissabte 19 de desembre</time></caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Hora</th>
+                    <th scope="col">Sala</th>
+                    <th scope="col">Format</th>
+                    <th scope="col">Places lliures</th>
+                    <th scope="col">Preu</th>
+                    <th scope="col">Acció</th>
+                  </tr>
+                </thead>
+                <tbody>
+                <tr>
+                  <th scope="row"><time datetime="2026-12-19T16:00">16:00</time></th>
+                  <td>Sala 1</td>
+                  <td>2D</td>
+                  <td>58</td>
+                  <td>8,00 €</td>
+                  <td><a class="enllac" href="seients.html">Reserva<span class="visualment-amagat"> la sessió de les 16:00</span></a></td>
+                </tr>
+                <tr>
+                  <th scope="row"><time datetime="2026-12-19T18:30">18:30</time></th>
+                  <td>Sala 3</td>
+                  <td>2D VOSE</td>
+                  <td>0</td>
+                  <td>8,50 €</td>
+                  <td class="completa">Completa</td>
+                </tr>
+                <tr>
+                  <th scope="row"><time datetime="2026-12-19T21:15">21:15</time></th>
+                  <td>Sala 2</td>
+                  <td>3D</td>
+                  <td>21</td>
+                  <td>9,00 €</td>
+                  <td><a class="enllac" href="seients.html">Reserva<span class="visualment-amagat"> la sessió de les 21:15</span></a></td>
+                </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="dia" id="dia-20">
+            <div class="taula-contenidor">
+              <table class="taula">
+                <caption class="visualment-amagat">Sessions del <time datetime="2026-12-20">diumenge 20 de desembre</time></caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Hora</th>
+                    <th scope="col">Sala</th>
+                    <th scope="col">Format</th>
+                    <th scope="col">Places lliures</th>
+                    <th scope="col">Preu</th>
+                    <th scope="col">Acció</th>
+                  </tr>
+                </thead>
+                <tbody>
+                <tr>
+                  <th scope="row"><time datetime="2026-12-20T17:00">17:00</time></th>
+                  <td>Sala 1</td>
+                  <td>2D</td>
+                  <td>80</td>
+                  <td>8,00 €</td>
+                  <td><a class="enllac" href="seients.html">Reserva<span class="visualment-amagat"> la sessió de les 17:00</span></a></td>
+                </tr>
+                <tr>
+                  <th scope="row"><time datetime="2026-12-20T19:30">19:30</time></th>
+                  <td>Sala 3</td>
+                  <td>2D VOSE</td>
+                  <td>45</td>
+                  <td>8,50 €</td>
+                  <td><a class="enllac" href="seients.html">Reserva<span class="visualment-amagat"> la sessió de les 19:30</span></a></td>
+                </tr>
+                <tr>
+                  <th scope="row"><time datetime="2026-12-20T22:00">22:00</time></th>
+                  <td>Sala 2</td>
+                  <td>3D</td>
+                  <td>63</td>
+                  <td>9,00 €</td>
+                  <td><a class="enllac" href="seients.html">Reserva<span class="visualment-amagat"> la sessió de les 22:00</span></a></td>
+                </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="peu">
+    <p>© 2026 CineReserva</p>
+    <ul>
+      <li><a href="#">Avís legal</a></li>
+      <li><a href="#">Privacitat</a></li>
+      <li><a href="#">Contacte</a></li>
+    </ul>
+  </footer>
+</body>
+</html>
